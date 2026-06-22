@@ -204,6 +204,7 @@ function Get-Dependencies {
         ForEach ($package in $packages) {
             Write-Host "Copying package reference $($package.Include) $($package.Version)..."
             $lib = Join-Path $root_dir "packages" $package.Include.ToLower() $package.Version.ToLower() "lib" $dotnet "$($package.Include).dll"
+            if (!(Test-Path $lib)) { continue } # Build-only packages have no library
             Copy-Item $lib $managed_dir -Force
             Copy-Item $lib $tools_dir -Force
         }

@@ -30,6 +30,8 @@
     <PackageReference Include="Oxide.MySql" Version="2.0.*" />
     <PackageReference Include="Oxide.SQLite" Version="2.0.*" />
     <PackageReference Include="Oxide.Unity" Version="2.0.*" />
+    <PackageReference Include="Oxide.Publicize.MSBuild" Version="2.0.*" />
+    <Publicize Include="Assembly-CSharp;Facepunch.Console" />
     <Reference Include="Assembly-CSharp" />
     <Reference Include="Assembly-CSharp-firstpass" />
     <Reference Include="BoomlagoonJSON" />

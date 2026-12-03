@@ -8,7 +8,7 @@
         {
           "Type": "InitOxide",
           "Hook": {
-            "InjectionIndex": 84,
+            "InjectionIndex": 81,
             "HookTypeName": "Initialize Oxide",
             "Name": "InitOxide",
             "HookName": "InitOxide",
@@ -21,7 +21,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "+wNdDxZUWVuuOAOiUchhDSV9MYjIm6W39N1i5Q9fv9Y=",
+            "MSILHash": "vpSvbDvVWMyDamMde8IClFwGcIDAJXvlEOMZ4gXDtks=",
             "HookCategory": "Server"
           }
         },
@@ -65,14 +65,14 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "LcCncsz/ou23BIQ8va6ukScgmMmvSK47qrqRRvgrMDA=",
+            "MSILHash": "x+y9/5oGT7nUQ0xcep9uayCJDWRWDhijhZWfoMiCs40=",
             "HookCategory": "Server"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 37,
+            "InjectionIndex": 40,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "l0, a0",
@@ -91,14 +91,14 @@
                 "Network.Connection"
               ]
             },
-            "MSILHash": "hERoBOPe1p8vgBmNwPNUaidF4/Tm4SonDidKCTodxCE=",
+            "MSILHash": "m0HA83zj7QKBn9H6tt3KL1uYJAohQTxnS3unolZIMiY=",
             "HookCategory": "Player"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 81,
+            "InjectionIndex": 82,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 3,
             "HookTypeName": "Simple",
@@ -116,14 +116,14 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "PCAF/nq3TXJpCGnfuW6KQHcPCU5Qcx5exIZonnc9oK4=",
+            "MSILHash": "QNzPLLgCOt85PDBMabYD/DVdD7sLWwLhEixV2LPXVpw=",
             "HookCategory": "Item"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 70,
+            "InjectionIndex": 71,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 3,
             "HookTypeName": "Simple",
@@ -141,7 +141,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "iJhR7j1yA6Il9ZtyVRAxvRrWOfRFPFVjozQKl7ch7QE=",
+            "MSILHash": "qKGEPZWrwernocaiPb57vK/H1EqpRB4W9rWXHovgBSw=",
             "HookCategory": "Item"
           }
         },
@@ -551,7 +551,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "wAmR5bPWa4AvvKSUBwW/TbbrziVarPD6jyoWaDEB77g=",
+            "MSILHash": "hjIYfQ63EumzfqiUJPBJada56GzXo84C3aNe1RnoxkM=",
             "HookCategory": "Player"
           }
         },
@@ -576,7 +576,7 @@
                 "System.Single"
               ]
             },
-            "MSILHash": "LME1FF1JowtJk/51OH7S+Rgr4sbH95Qr1OfNpoaoOCY=",
+            "MSILHash": "vovirEVGK8SL/xMljiOKGAOwxutaDfofXr14Wm3uiUs=",
             "HookCategory": "Player"
           }
         },
@@ -601,7 +601,7 @@
                 "Network.Connection"
               ]
             },
-            "MSILHash": "V6q+5QtbT/5du84JQGWGGHs8+bYFR/szw2y0LfSA9mo=",
+            "MSILHash": "KvZOlcOAKwQ8qq3vs/6AHYyVUqg83jV0k1igKbLmMzw=",
             "HookCategory": "Player"
           }
         },
@@ -662,25 +662,28 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 76,
+            "InjectionIndex": 52,
             "ReturnBehavior": 1,
             "ArgumentBehavior": 4,
-            "ArgumentString": "this, a0.player, l0.gradeBase.type, l0.gradeBase.skin",
+            "ArgumentString": "this, a1, a0.gradeBase.type, a0.gradeBase.skin",
             "HookTypeName": "Simple",
             "Name": "OnStructureUpgrade",
             "HookName": "OnStructureUpgrade",
+            "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BuildingBlock",
             "Flagged": false,
             "Signature": {
               "Exposure": 0,
-              "Name": "DoUpgradeToGrade",
+              "Name": "TryUpgradeToGrade",
               "ReturnType": "System.Void",
               "Parameters": [
-                "BaseEntity/RPCMessage"
+                "ConstructionGrade",
+                "BasePlayer",
+                "System.Boolean"
               ]
             },
-            "MSILHash": "o3I43rl1lolIyFkAJZ/jXvACNZ4uB6U52vuHoN5KqbM=",
+            "MSILHash": "H3aOOsoz82P7mq9WpqO3VUNO33SBDalPzHJw/Q2DiTM=",
             "HookCategory": "Structure"
           }
         },
@@ -812,7 +815,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 134,
+            "InjectionIndex": 135,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, a0.player, l0",
@@ -830,7 +833,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "zWuWIFZi6KdspSJq6meAWOl96ja9jepV+VfwJtWHd34=",
+            "MSILHash": "045YdXVyvq1gabH9hMBS3nXlCyX6WYF0zrOEAUzKRFk=",
             "HookCategory": "Structure"
           }
         },
@@ -876,7 +879,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "VD3OXiR5cGILs42Vm77I5/EdTO86IZHqzeAzybaQt1s=",
+            "MSILHash": "pA775AFsfRGWcPFKP5BPcNLYvDoThIqnLiYOxMrCP/0=",
             "HookCategory": "Player"
           }
         },
@@ -906,7 +909,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 165,
+            "InjectionIndex": 154,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, a0.player",
@@ -924,14 +927,14 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "5SUW0MDL8+JcAfcjRUaP1/yG2JHK/u2nCsyDoV7pb3k=",
+            "MSILHash": "e6G0RK3WvgnoNMX7Hv8VU0tIYRerWjIiaXvvO3UculA=",
             "HookCategory": "Structure"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 92,
+            "InjectionIndex": 81,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, a0.player",
@@ -950,7 +953,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "5NJ7XLHPcNaQrrAUGPqEVyKg3LTSlzl5uQ+OdIhTEDU=",
+            "MSILHash": "XEv7TPRzRRsY0BGNaJ5RJGnEKqfX7KkmAtE0Vj8RYBk=",
             "HookCategory": "Structure"
           }
         },
@@ -1099,7 +1102,7 @@
                 "ItemCraftTask"
               ]
             },
-            "MSILHash": "XHTRyab7gum6/SFVt+nKnHSxwX/RfFNPZpDL0xzErCk=",
+            "MSILHash": "oDQ/Up+c1OKMusawLiKpASWSlfYkzRV9liBt/q8R/Rw=",
             "HookCategory": "Item"
           }
         },
@@ -1419,7 +1422,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "+Q4m2ZewbidIA1eSnLpodKaqs1H1IbHyrvfGaI16Yb4=",
+            "MSILHash": "ngfno/RibPMTxG3ZzywJJ7SToFXByeTbG7JLXaixGSs=",
             "HookCategory": "Structure"
           }
         },
@@ -1448,7 +1451,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "wFUsLUb5dkwSE8z9iysYPo14r1mBq+xrlGogoQ4OOTs=",
+            "MSILHash": "bZKiHfJ9iS113KHw/6wzLcJUj6NRXiHLq/0G7S7wk+w=",
             "HookCategory": "Item"
           }
         },
@@ -1572,7 +1575,7 @@
                 "System.Int32"
               ]
             },
-            "MSILHash": "cAywJVXB7VtQm6yG4HtA0SHyY4oGnA4nCenX/Xgzd6E=",
+            "MSILHash": "MkQNLUkHrRoxBeEp1LMcVQBuXOAJK6tAsCoudMW3ogE=",
             "HookCategory": "Item"
           }
         },
@@ -1796,7 +1799,7 @@
                 "ProtoBuf.CreateBuilding"
               ]
             },
-            "MSILHash": "KtEFPpOMVd9jW7jH25p0VLWwkW9ICDJsSoSvlycrlWM=",
+            "MSILHash": "lQviSCOklUZkiSrsMWSdMdsZcLFSIYUgB5k7rObILrU=",
             "HookCategory": "Structure"
           }
         },
@@ -2311,7 +2314,7 @@
                 "Network.Message"
               ]
             },
-            "MSILHash": "gyi5OpKi3cyAZ/1sex3Ne9YN3JY/HGfVtlkaO/Vyhpk=",
+            "MSILHash": "gI6Io4bkSPaCwP7J2RvTY/qWHJqAJ6WtAvIQPXbVlAQ=",
             "HookCategory": "Player"
           }
         },
@@ -2337,7 +2340,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "Y45lcyhDV7NB976Emt1BWmMjeSETXDX0MgVjA6AvrIU=",
+            "MSILHash": "D1bVI8zZMA2PLDHrxATr3VtnKNM+QEfDug+coNJ//rw=",
             "HookCategory": "Server"
           }
         },
@@ -2359,14 +2362,14 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "8ZZ2SOrUg/g2wF7+uQBnOArd4WpPgPVCMwpPvMefJF0=",
+            "MSILHash": "GYR+8r4x9XRXuimZg2Ry8dpiuM91fQTynDTfM04lcPw=",
             "HookCategory": "Server"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 371,
+            "InjectionIndex": 383,
             "ReturnBehavior": 1,
             "ArgumentBehavior": 4,
             "ArgumentString": "l1",
@@ -2385,7 +2388,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "Y45lcyhDV7NB976Emt1BWmMjeSETXDX0MgVjA6AvrIU=",
+            "MSILHash": "D1bVI8zZMA2PLDHrxATr3VtnKNM+QEfDug+coNJ//rw=",
             "BaseHookName": "OnNewSave",
             "HookCategory": "Server"
           }
@@ -2549,7 +2552,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "mDpevHEM/AR4hNF9Hv+J1ZtPnD15Du8AGKMoKAnATHw=",
+            "MSILHash": "Qg52siJ30sgxrRJU9jSHL1EzFANnDYUrg45E8TBB9SU=",
             "HookCategory": "Player"
           }
         },
@@ -3067,7 +3070,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "FGmAV8iiYIo05koGFRsDFomFKaDUu6y4CLqxqrHPXY0=",
+            "MSILHash": "8yFElh2i7fEZOG//fad36QtzM5vGhZs5VLUNSy2cnhw=",
             "HookCategory": "Server"
           }
         },
@@ -3092,7 +3095,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "GfrmXfuoJkLKFMgpRmUR3zMhSf9ateP1mWlylh1WXsE=",
+            "MSILHash": "2DuRYNL5MIJkiiCmGP+LoW/VJnuKOxppkZACXaWgR5o=",
             "HookCategory": "Item"
           }
         },
@@ -3466,7 +3469,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "oOMileLpfIaKW5LgEovCXT8MpEO9J4ezqbY5zj5tMaA=",
+            "MSILHash": "90L5UOiY8XE3ctJXDw6JQY12OuTCKSo5hvd9ZGzbvGU=",
             "HookCategory": "Item"
           }
         },
@@ -3622,29 +3625,6 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 9,
-            "ReturnBehavior": 1,
-            "ArgumentBehavior": 4,
-            "ArgumentString": "this, this.AttackTarget",
-            "HookTypeName": "Simple",
-            "Name": "OnNpcAttack [BaseNpc]",
-            "HookName": "OnNpcAttack",
-            "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "BaseNpc",
-            "Flagged": false,
-            "Signature": {
-              "Exposure": 2,
-              "Name": "StartAttack",
-              "ReturnType": "System.Void",
-              "Parameters": []
-            },
-            "MSILHash": "I+5FWMry7mzxw+J+4sMKAoeXXHOaJiFlkVo6JKLrjRI=",
-            "HookCategory": "NPC"
-          }
-        },
-        {
-          "Type": "Simple",
-          "Hook": {
             "InjectionIndex": 47,
             "ReturnBehavior": 1,
             "ArgumentBehavior": 4,
@@ -3744,7 +3724,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "PiwSnv+2htz54WuR7J3ZBrcMjs8NwZpBxk8gqjZ5uws=",
+            "MSILHash": "L57pwziank/qKlJVYVvzDVRrivoxeZ8LvD5tMtuMtX8=",
             "HookCategory": "Structure"
           }
         },
@@ -3921,10 +3901,10 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 15,
+            "InjectionIndex": 51,
             "ReturnBehavior": 3,
             "ArgumentBehavior": 4,
-            "ArgumentString": "this, l0 => l0",
+            "ArgumentString": "this, l1 => l1",
             "HookTypeName": "Simple",
             "Name": "OnPlayerRespawn",
             "HookName": "OnPlayerRespawn",
@@ -3937,7 +3917,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "BR7YilOz6jQIAt9U8M1hnVvlfshnhxzkCJsCBxVR+3Y=",
+            "MSILHash": "rzK7ywLlnN/5mujPe3BI3M3GhGtjaU3DO2qSNpIInRU=",
             "HookCategory": "Player"
           }
         },
@@ -5005,31 +4985,6 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 0,
-            "ReturnBehavior": 1,
-            "ArgumentBehavior": 3,
-            "ArgumentString": "",
-            "HookTypeName": "Simple",
-            "Name": "IOnNpcTarget [BaseNpc]",
-            "HookName": "IOnNpcTarget",
-            "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "BaseNpc",
-            "Flagged": false,
-            "Signature": {
-              "Exposure": 2,
-              "Name": "GetWantsToAttack",
-              "ReturnType": "System.Single",
-              "Parameters": [
-                "BaseEntity"
-              ]
-            },
-            "MSILHash": "jqblFXYqlGSCbMi7JuiulJX1MtOCxJCwYAV5gzIxsqM=",
-            "HookCategory": "NPC"
-          }
-        },
-        {
-          "Type": "Simple",
-          "Hook": {
             "InjectionIndex": 7,
             "ReturnBehavior": 1,
             "ArgumentBehavior": 4,
@@ -5138,31 +5093,6 @@
             },
             "MSILHash": "mhSqNmf+VDg5DcxfzqPk/m3o5yDMdSdrqR0zk00wNaA=",
             "HookCategory": "Entity"
-          }
-        },
-        {
-          "Type": "Simple",
-          "Hook": {
-            "InjectionIndex": 110,
-            "ReturnBehavior": 1,
-            "ArgumentBehavior": 4,
-            "ArgumentString": "this, l0",
-            "HookTypeName": "Simple",
-            "Name": "OnExperimentStart",
-            "HookName": "OnExperimentStart",
-            "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "Workbench",
-            "Flagged": false,
-            "Signature": {
-              "Exposure": 2,
-              "Name": "RPC_BeginExperiment",
-              "ReturnType": "System.Void",
-              "Parameters": [
-                "BaseEntity/RPCMessage"
-              ]
-            },
-            "MSILHash": "qataW2cXVUaPEOBVVeqJQMIO0Xywzz1qTnP2oMmQGq0=",
-            "HookCategory": "Player"
           }
         },
         {
@@ -6048,7 +5978,7 @@
                 "Construction"
               ]
             },
-            "MSILHash": "ixY2OuJ7v0Od4C2pOwKxxV6h28yRF/683P8ovX0s5O4=",
+            "MSILHash": "SMusNapj3dzYU83E5A86uWuexf1DP5mGU+Lzs1rCD/Y=",
             "HookCategory": "Structure"
           }
         },
@@ -6075,7 +6005,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "F9N/45Jiz5zJbqnMybPr+KetaavTyrOb+WtgOWVMjyM=",
+            "MSILHash": "aZJDzp1aoiqiFkcLsFReYKa4dfOOw1FOK2jJWiqD5WU=",
             "HookCategory": "Player"
           }
         },
@@ -6554,7 +6484,7 @@
                 "Network.Message"
               ]
             },
-            "MSILHash": "6qQ8ZuXZQ7bo6pbgaoKfAdCXAK4TZ6Ao6GxdhJaj7tY=",
+            "MSILHash": "a82BGYmXVEZd2eNmPYeM0tChoae6lSDWjbG0b0PiPzQ=",
             "HookCategory": "Player"
           }
         },
@@ -6678,7 +6608,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "O2XZCrfc60BBCOD3g7H+9e1uKxpbQFITS1eKp1wWC9Y=",
+            "MSILHash": "TPAGeDppFYwazI8w+Y48RA89zgmj+u86MbhiQvTxb/E=",
             "HookCategory": "Player"
           }
         },
@@ -6704,7 +6634,7 @@
                 "Construction"
               ]
             },
-            "MSILHash": "scDiLTH7KMND6VbGq6LtfLkgSKGzQIyamoLaIvWFVEA=",
+            "MSILHash": "6vv5ED6WXtYck6LKq6uBFg0TOvR/UIG8/bzMbcAFcO8=",
             "HookCategory": "Player"
           }
         },
@@ -6730,7 +6660,7 @@
                 "Construction"
               ]
             },
-            "MSILHash": "qoNPTrdnX0Be9CwE4XgAd/+iu2kNcez1SnR50f5IXOY=",
+            "MSILHash": "GT/FbZ8fymsvv691O3+h8BBVgtq6wzrHHy3JND+xnAM=",
             "HookCategory": "Player"
           }
         },
@@ -8032,7 +7962,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 8,
+            "InjectionIndex": 18,
             "ReturnBehavior": 1,
             "ArgumentBehavior": 4,
             "ArgumentString": "l0, this",
@@ -8050,7 +7980,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "QBe9Wv/upbC89GzAYpIpb+jh52JZ6AevAw5ga/9UQ00=",
+            "MSILHash": "gHNqzm5Dw0cxBZNIcDuQ90PusUzL78HQib0vXus7WKQ=",
             "HookCategory": "Player"
           }
         },
@@ -8109,7 +8039,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 225,
+            "InjectionIndex": 232,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 1,
             "HookTypeName": "Simple",
@@ -8126,7 +8056,7 @@
                 "Network.Connection"
               ]
             },
-            "MSILHash": "NhbhrDHt29mxVaMfVedRHaELDuMoI9p1tY3Z3psnrmQ=",
+            "MSILHash": "eUUizX/oXLghE7q0rqVqRvimrx340e3UzLC2awOEVQ4=",
             "HookCategory": "Player"
           }
         },
@@ -8157,13 +8087,14 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 12,
+            "InjectionIndex": 16,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "a0, l3",
             "HookTypeName": "Simple",
             "Name": "OnBuildingSplit",
             "HookName": "OnBuildingSplit",
+            "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ServerBuildingManager",
             "Flagged": false,
@@ -8172,10 +8103,12 @@
               "Name": "Split",
               "ReturnType": "System.Void",
               "Parameters": [
-                "BuildingManager/Building"
+                "BuildingManager/Building",
+                "DecayEntity",
+                "System.Collections.Generic.List`1<BaseEntity/LinkPiece`1<BuildingBlock>>"
               ]
             },
-            "MSILHash": "x9bqpb59MDJ8RFmuoWYoktlWTirDqTECxITzxsE9wcc=",
+            "MSILHash": "LpsUAMtPQrQd3aolDVDZsdGmrj2m+rmlj7zkoUP7Vno=",
             "HookCategory": "Structure"
           }
         },
@@ -8802,7 +8735,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "aQxeHsW8xyIrYk3JDt6Sc0WIwZmkFuUUaCjohaVS4kY=",
+            "MSILHash": "7sab/W1u8S+2Mud2PhcE1gz5o/B9fi0v7JoLlrFkf9s=",
             "HookCategory": "Player"
           }
         },
@@ -9475,7 +9408,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 63,
+            "InjectionIndex": 64,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, a0.player",
@@ -9493,7 +9426,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "kkAm2hdCCqIIar6S6H1S287O1Wdq3YhPAYMgSFGzcvU=",
+            "MSILHash": "XB14e+1hD5Qnp2M0k/aXeoIOJbCGIn5YsUpQYxtw/y4=",
             "HookCategory": "Structure"
           }
         },
@@ -9668,7 +9601,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "AcGzwXdeXfQAIW2gqtCA2szhmgs0mMsvWqVAF5u2gA8=",
+            "MSILHash": "wu+tFpj0lG5n86DDbk9/85v00SQdK3fsUeBBuBuAcDM=",
             "HookCategory": "Server"
           }
         },
@@ -9691,7 +9624,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "1Ql6aZ8LSWk38FTyOy8ggo1GM02vdnVEjiNxI1S6vIQ=",
+            "MSILHash": "I6Sk18CiWibkk/2pX3JyKHgZvkwSNUVX4g76vRk9/nA=",
             "HookCategory": "Player"
           }
         },
@@ -9714,7 +9647,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "1Ql6aZ8LSWk38FTyOy8ggo1GM02vdnVEjiNxI1S6vIQ=",
+            "MSILHash": "I6Sk18CiWibkk/2pX3JyKHgZvkwSNUVX4g76vRk9/nA=",
             "BaseHookName": "OnDefaultItemsReceive",
             "HookCategory": "Player"
           }
@@ -9749,7 +9682,7 @@
         {
           "Type": "Modify",
           "Hook": {
-            "InjectionIndex": 25,
+            "InjectionIndex": 15,
             "RemoveCount": 0,
             "Instructions": [
               {
@@ -9758,7 +9691,7 @@
                 "Operand": "OnPlayerSpawn"
               },
               {
-                "OpCode": "ldloc_2",
+                "OpCode": "ldloc_1",
                 "OpType": "None"
               },
               {
@@ -9773,10 +9706,10 @@
               {
                 "OpCode": "brfalse_s",
                 "OpType": "Instruction",
-                "Operand": 25
+                "Operand": 15
               },
               {
-                "OpCode": "ldloc_2",
+                "OpCode": "ldloc_1",
                 "OpType": "None"
               },
               {
@@ -9798,7 +9731,7 @@
                 "Network.Connection"
               ]
             },
-            "MSILHash": "AT33UCRRNAh5DyaQmRlvQ1CdvQUIm4OlB/7Jm7U5At4=",
+            "MSILHash": "HnCYu1kKkY/dAVWorxXUvod8qU4+w8FdP0d1pdhuQqA=",
             "HookCategory": "Player"
           }
         },
@@ -9880,14 +9813,14 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "6b7rOrINulSqnJxbhGhprbAObMbgOojgLxwkbwS/xvo=",
+            "MSILHash": "FlDUblRPzJXbYd86J+S9AqFPPtX/K15kA1z3htydbtI=",
             "HookCategory": "Player"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 186,
+            "InjectionIndex": 215,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, l3",
@@ -9909,7 +9842,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "6b7rOrINulSqnJxbhGhprbAObMbgOojgLxwkbwS/xvo=",
+            "MSILHash": "FlDUblRPzJXbYd86J+S9AqFPPtX/K15kA1z3htydbtI=",
             "BaseHookName": "OnPlayerCorpseSpawn",
             "HookCategory": "Player"
           }
@@ -10457,7 +10390,7 @@
               {
                 "OpCode": "leave_s",
                 "OpType": "Instruction",
-                "Operand": 76
+                "Operand": 77
               }
             ],
             "HookTypeName": "Modify",
@@ -10719,7 +10652,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 111,
+            "InjectionIndex": 119,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 0,
             "HookTypeName": "Simple",
@@ -10736,7 +10669,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "UxShorFi3mm7Xc9z/pcHP/gSvEeu1eaX/4RFwHQ1fFU=",
+            "MSILHash": "jquziI3wcSN0Bfw4M6it9/lvkSn5Uw954N1nJD+iZpY=",
             "HookCategory": "Server"
           }
         },
@@ -11864,77 +11797,6 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 190,
-            "ReturnBehavior": 0,
-            "ArgumentBehavior": 4,
-            "ArgumentString": "this, l0",
-            "HookTypeName": "Simple",
-            "Name": "OnExperimentStarted",
-            "HookName": "OnExperimentStarted",
-            "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "Workbench",
-            "Flagged": false,
-            "Signature": {
-              "Exposure": 2,
-              "Name": "RPC_BeginExperiment",
-              "ReturnType": "System.Void",
-              "Parameters": [
-                "BaseEntity/RPCMessage"
-              ]
-            },
-            "MSILHash": "qataW2cXVUaPEOBVVeqJQMIO0Xywzz1qTnP2oMmQGq0=",
-            "BaseHookName": "OnExperimentStart",
-            "HookCategory": "Player"
-          }
-        },
-        {
-          "Type": "Simple",
-          "Hook": {
-            "InjectionIndex": 13,
-            "ReturnBehavior": 4,
-            "ArgumentBehavior": 1,
-            "HookTypeName": "Simple",
-            "Name": "OnExperimentEnd",
-            "HookName": "OnExperimentEnd",
-            "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "Workbench",
-            "Flagged": false,
-            "Signature": {
-              "Exposure": 2,
-              "Name": "ExperimentComplete",
-              "ReturnType": "System.Void",
-              "Parameters": []
-            },
-            "MSILHash": "jLt3gPpR1VimFb8sTiIg4xG0GiMgPytiHc+/6QVQOMA=",
-            "HookCategory": "Player"
-          }
-        },
-        {
-          "Type": "Simple",
-          "Hook": {
-            "InjectionIndex": 106,
-            "ReturnBehavior": 0,
-            "ArgumentBehavior": 1,
-            "HookTypeName": "Simple",
-            "Name": "OnExperimentEnded",
-            "HookName": "OnExperimentEnded",
-            "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "Workbench",
-            "Flagged": false,
-            "Signature": {
-              "Exposure": 2,
-              "Name": "ExperimentComplete",
-              "ReturnType": "System.Void",
-              "Parameters": []
-            },
-            "MSILHash": "jLt3gPpR1VimFb8sTiIg4xG0GiMgPytiHc+/6QVQOMA=",
-            "BaseHookName": "OnExperimentEnd",
-            "HookCategory": "Player"
-          }
-        },
-        {
-          "Type": "Simple",
-          "Hook": {
             "InjectionIndex": 17,
             "ReturnBehavior": 4,
             "ArgumentBehavior": 4,
@@ -12584,14 +12446,14 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "uMHxLuldHqZ4KRhrXZEoDiJkt4SWiU/ErhES14OqJaA=",
+            "MSILHash": "NgEnfWdK1c76dxecFtPJhcbWOFv4nVcGEowsa4HVSEM=",
             "HookCategory": "TechTree"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 309,
+            "InjectionIndex": 311,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, l5, l0, l14",
@@ -12609,7 +12471,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "uMHxLuldHqZ4KRhrXZEoDiJkt4SWiU/ErhES14OqJaA=",
+            "MSILHash": "NgEnfWdK1c76dxecFtPJhcbWOFv4nVcGEowsa4HVSEM=",
             "BaseHookName": "OnTechTreeNodeUnlock",
             "HookCategory": "TechTree"
           }
@@ -12730,7 +12592,7 @@
                 "System.Int32"
               ]
             },
-            "MSILHash": "BZSCR4Ohijo5qswjCEOPXtYprRwKyYrL7FqrT/nWakQ=",
+            "MSILHash": "Vkb3maK0kjBO8eW93IHwTefcbq58rTC6bOiFnRMTAgg=",
             "HookCategory": "Phone"
           }
         },
@@ -12982,7 +12844,7 @@
                 "MarketTerminal"
               ]
             },
-            "MSILHash": "xrKPZMm4kR9tRwSaEDEVPKa4M8rZA4MfbVOjIr3aSK0=",
+            "MSILHash": "uQhj+Ssq+JV68EC9oxnHF8JmAUE5DWNi2tXnGOqR8wA=",
             "HookCategory": "Vending"
           }
         },
@@ -13588,7 +13450,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "nyzau1Q6wTFUAjzOW1JH79dCPFgDOfWkUAI05Gdach0=",
+            "MSILHash": "9e/0ZblRA7XHG+JpOjCW0FD0WYz0ZkNZUQLPUF6zGQs=",
             "HookCategory": "Player"
           }
         },
@@ -13616,14 +13478,6 @@
                 "OpCode": "call",
                 "OpType": "Method",
                 "Operand": "Oxide.Core|Oxide.Core.Interface|CallHook(System.String,System.Object)"
-              },
-              {
-                "OpCode": "stloc_3",
-                "OpType": "None"
-              },
-              {
-                "OpCode": "ldloc_3",
-                "OpType": "None"
               },
               {
                 "OpCode": "ldnull",
@@ -13655,7 +13509,7 @@
               "ReturnType": "System.Boolean",
               "Parameters": []
             },
-            "MSILHash": "GQZuZXLa4wXUhPvG3pvA7UZ4/HklGdDdRr82cviUDjo=",
+            "MSILHash": "Vl3KoX1QcpHeNjZ4i1S4wQACGHr3TAX8IK/vhqINSoo=",
             "HookCategory": "Player"
           }
         },
@@ -13999,7 +13853,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 7,
+            "InjectionIndex": 11,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "l0, this",
@@ -14017,7 +13871,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "QBe9Wv/upbC89GzAYpIpb+jh52JZ6AevAw5ga/9UQ00=",
+            "MSILHash": "gHNqzm5Dw0cxBZNIcDuQ90PusUzL78HQib0vXus7WKQ=",
             "BaseHookName": "OnPlayerWantsDismount",
             "HookCategory": "Player"
           }
@@ -15031,7 +14885,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 326,
+            "InjectionIndex": 327,
             "ReturnBehavior": 4,
             "ArgumentBehavior": 4,
             "ArgumentString": "a0, l21, a5, this, a3",
@@ -15055,7 +14909,7 @@
                 "MarketTerminal"
               ]
             },
-            "MSILHash": "xrKPZMm4kR9tRwSaEDEVPKa4M8rZA4MfbVOjIr3aSK0=",
+            "MSILHash": "uQhj+Ssq+JV68EC9oxnHF8JmAUE5DWNi2tXnGOqR8wA=",
             "BaseHookName": "OnVendingTransaction",
             "HookCategory": "Vending"
           }
@@ -15082,7 +14936,7 @@
                 "System.String"
               ]
             },
-            "MSILHash": "DuiAQHX9CT2PXIfL7BQoKLvXN8NXlW5HMsUI4FCdM7w=",
+            "MSILHash": "/RHXH8VWu1jFniXLwjRiWmd5b2O3Q6uE9CkMND3vnzA=",
             "HookCategory": "Vending"
           }
         },
@@ -16027,7 +15881,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 127,
+            "InjectionIndex": 131,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 1,
             "HookTypeName": "Simple",
@@ -16042,7 +15896,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "VD3OXiR5cGILs42Vm77I5/EdTO86IZHqzeAzybaQt1s=",
+            "MSILHash": "pA775AFsfRGWcPFKP5BPcNLYvDoThIqnLiYOxMrCP/0=",
             "BaseHookName": "OnPlayerSleepEnd",
             "HookCategory": "Player"
           }
@@ -16278,7 +16132,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 451,
+            "InjectionIndex": 454,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 0,
             "HookTypeName": "Simple",
@@ -16293,14 +16147,14 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "T+7Zcu/0m4Oo5hARowKbuf2u+/aXSupHIWoJjY4a0xY=",
+            "MSILHash": "XcBxbm1rBzLDh3gOA6wyPNk6CwW0rlYi/HpuRwEpgus=",
             "HookCategory": "Server"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 116,
+            "InjectionIndex": 117,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, a0.player",
@@ -16318,7 +16172,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "tBOfvYbF9sG1SM7HY4SJ0dCLyw4VnO90bkkpKLwnKnQ=",
+            "MSILHash": "/DjBcMHMeAYzL6MFND8ddi5czCF4wLc7EJ3O1LtW5S0=",
             "HookCategory": "Structure"
           }
         },
@@ -16822,14 +16676,14 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "TMSGSvoxFtvDG+H6vtytTn/5By7qSwSdjlslgi2NbWc=",
+            "MSILHash": "lQxIhoYRUxEeEhvO/nKMQIdJYWNtdbE91Kt1/qnorOM=",
             "HookCategory": "Entity"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 250,
+            "InjectionIndex": 251,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "l5, l1, l0, l2",
@@ -16847,7 +16701,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "TMSGSvoxFtvDG+H6vtytTn/5By7qSwSdjlslgi2NbWc=",
+            "MSILHash": "lQxIhoYRUxEeEhvO/nKMQIdJYWNtdbE91Kt1/qnorOM=",
             "BaseHookName": "OnPhotoCapture",
             "HookCategory": "Entity"
           }
@@ -17048,7 +16902,7 @@
                 "System.String"
               ]
             },
-            "MSILHash": "DuiAQHX9CT2PXIfL7BQoKLvXN8NXlW5HMsUI4FCdM7w=",
+            "MSILHash": "/RHXH8VWu1jFniXLwjRiWmd5b2O3Q6uE9CkMND3vnzA=",
             "BaseHookName": "OnVendingShopOpen [NPCTalking]",
             "HookCategory": "Vending"
           }
@@ -17192,7 +17046,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 128,
+            "InjectionIndex": 129,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, l0, a0.player, l1",
@@ -17210,7 +17064,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "4Yt+yxm6fE/YhS+LaUTXtj/N+T58MPLaMYwYPFrRFeA=",
+            "MSILHash": "T8vd4Z0yanx0vyuyc1YiOekFzNbe2QjEjZpv/spowfs=",
             "HookCategory": "Item"
           }
         },
@@ -17470,7 +17324,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "O3LT4SRRVLPMwUYtr3Vs4ibLMWfbcXVD0CwrG82OjRI=",
+            "MSILHash": "rh7WefKicbB7OCswjbADKRaPFXKnrgL+rNAOQ9FTm0k=",
             "HookCategory": "Item"
           }
         },
@@ -17484,6 +17338,7 @@
             "HookTypeName": "Simple",
             "Name": "OnInventoryItemsTake",
             "HookName": "OnInventoryItemsTake",
+            "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PlayerInventory",
             "Flagged": false,
@@ -17494,10 +17349,11 @@
               "Parameters": [
                 "System.Collections.Generic.List`1<Item>",
                 "System.Int32",
-                "System.Int32"
+                "System.Int32",
+                "System.Boolean"
               ]
             },
-            "MSILHash": "v5jzP7UKBER1kp6dyYXqEbyv0iq1ASqAN1abI26KJFQ=",
+            "MSILHash": "hAS1fbX/W2c3UYFfSBzEO5pNyk834CMLBJ8y2YCxyxs=",
             "HookCategory": "Item"
           }
         },
@@ -17511,6 +17367,7 @@
             "HookTypeName": "Simple",
             "Name": "OnInventoryItemsFind",
             "HookName": "OnInventoryItemsFind",
+            "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PlayerInventory",
             "Flagged": false,
@@ -17520,10 +17377,11 @@
               "ReturnType": "System.Void",
               "Parameters": [
                 "System.Collections.Generic.List`1<Item>",
-                "System.Int32"
+                "System.Int32",
+                "System.Boolean"
               ]
             },
-            "MSILHash": "NUq61OKWciLbE/OETtjha3B/7C3f6wNRKk75fg6wXgw=",
+            "MSILHash": "LI/63a07AOiittTi/KpUsQxGmat6q1cOFFwNsXB52fI=",
             "HookCategory": "Item"
           }
         },
@@ -17844,7 +17702,7 @@
                 "BuildingManager/Building"
               ]
             },
-            "MSILHash": "kd588LEbNls3Wak1pbmSnrDPpZdy8B3IgbWBZswsiOk=",
+            "MSILHash": "G8iNPwkPzBzauItFqGXgo0wx/b2IV554VvftL0Thylw=",
             "HookCategory": "Structure"
           }
         },
@@ -17969,7 +17827,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "qB+tAWIzgfgEru2ECvN/mW23ccOoY2J/2hqwNOaHT3U=",
+            "MSILHash": "P/nEYOq78s7nLemt5MCsSEjcA2wB6Pq6vQ963mPY+vU=",
             "HookCategory": "Vehicle"
           }
         },
@@ -18199,7 +18057,7 @@
               "ReturnType": "Item",
               "Parameters": []
             },
-            "MSILHash": "cA5MLPa50dcC1XqsMlgjjydJ02PtdtBpjBTUriStBQY=",
+            "MSILHash": "naI4FBbmlGXrIMmD2JzD5uFAVsEFlCGa7Wq7KI6yuIs=",
             "HookCategory": "Item"
           }
         },
@@ -18222,7 +18080,7 @@
               "ReturnType": "Item",
               "Parameters": []
             },
-            "MSILHash": "/SB1K0B0T5ACufVfaqBo16HlD8NZ4wWuj6znMDt6QfE=",
+            "MSILHash": "veB5ZLYwLQQETO/mTWLWHkdn638vDLWilqUe0yDPeKU=",
             "HookCategory": "Item"
           }
         },
@@ -18527,7 +18385,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "HXcVMGP95ocXJHX0o16mDdcgv21aL9todtfmhA+8AO4=",
+            "MSILHash": "RO20AxY1onPnsuWQ2G1ti0BfHim7d/bd0ebm8Dc6w0I=",
             "HookCategory": "Player"
           }
         },
@@ -18540,7 +18398,7 @@
               {
                 "OpCode": "leave",
                 "OpType": "Instruction",
-                "Operand": 771
+                "Operand": 809
               }
             ],
             "HookTypeName": "Modify",
@@ -18555,7 +18413,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "HXcVMGP95ocXJHX0o16mDdcgv21aL9todtfmhA+8AO4=",
+            "MSILHash": "RO20AxY1onPnsuWQ2G1ti0BfHim7d/bd0ebm8Dc6w0I=",
             "BaseHookName": "IOnPlayerChat",
             "HookCategory": "Player"
           }
@@ -18584,7 +18442,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "HXcVMGP95ocXJHX0o16mDdcgv21aL9todtfmhA+8AO4=",
+            "MSILHash": "RO20AxY1onPnsuWQ2G1ti0BfHim7d/bd0ebm8Dc6w0I=",
             "BaseHookName": "IOnPlayerChat[patch]",
             "HookCategory": "Player"
           }
@@ -18991,7 +18849,7 @@
                 "System.Int32"
               ]
             },
-            "MSILHash": "ojjL41cYJzBOeZcXtUvBoPZ1KQfWcCs5dXMT9mLiml8=",
+            "MSILHash": "nAjEtZaLrUxVFASZZaUQay6x5PfocwD/fGEui+2abjY=",
             "HookCategory": "Item"
           }
         },
@@ -19470,7 +19328,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 32,
+            "InjectionIndex": 56,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, a0, a1",
@@ -19489,7 +19347,7 @@
                 "IUGCBrowserEntity"
               ]
             },
-            "MSILHash": "pJ5QOCTTL+VbmUfLkHjZmVE6lA54Mmu+gdV1LmkRTXw=",
+            "MSILHash": "ZTtDJOBsCbRL0OKS9tTPRvQ8stn1ozODa6r3jV85PLE=",
             "HookCategory": "Structure"
           }
         },
@@ -19914,7 +19772,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 11,
+            "InjectionIndex": 15,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, v0",
@@ -19931,7 +19789,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "Wb/kyb0bsyhyJebc+70lR08rBv6MTzw4LN/IrxEAv+A=",
+            "MSILHash": "OzUvTYo/eNPhhNeekTahHUMezXDKj1n3EkimtqZULes=",
             "HookCategory": "Player"
           }
         },
@@ -20428,25 +20286,28 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 240,
+            "InjectionIndex": 207,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
-            "ArgumentString": "this, a0.player, l0.gradeBase.type, l0.gradeBase.skin",
+            "ArgumentString": "this, a1, a0.gradeBase.type, a0.gradeBase.skin",
             "HookTypeName": "Simple",
             "Name": "OnStructureUpgraded",
             "HookName": "OnStructureUpgraded",
+            "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BuildingBlock",
             "Flagged": false,
             "Signature": {
               "Exposure": 0,
-              "Name": "DoUpgradeToGrade",
+              "Name": "TryUpgradeToGrade",
               "ReturnType": "System.Void",
               "Parameters": [
-                "BaseEntity/RPCMessage"
+                "ConstructionGrade",
+                "BasePlayer",
+                "System.Boolean"
               ]
             },
-            "MSILHash": "o3I43rl1lolIyFkAJZ/jXvACNZ4uB6U52vuHoN5KqbM=",
+            "MSILHash": "H3aOOsoz82P7mq9WpqO3VUNO33SBDalPzHJw/Q2DiTM=",
             "BaseHookName": "OnStructureUpgrade",
             "HookCategory": "Structure"
           }
@@ -20794,9 +20655,11 @@
             "InjectionIndex": 0,
             "ReturnBehavior": 1,
             "ArgumentBehavior": 3,
+            "ArgumentString": "",
             "HookTypeName": "Simple",
             "Name": "OnInventoryItemFind",
             "HookName": "OnInventoryItemFind",
+            "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PlayerInventory",
             "Flagged": false,
@@ -20805,10 +20668,11 @@
               "Name": "FindItemByItemID",
               "ReturnType": "Item",
               "Parameters": [
-                "System.Int32"
+                "System.Int32",
+                "System.Boolean"
               ]
             },
-            "MSILHash": "mIgsOlsY5+agJeJrRGUOuKUpnUOk7hvTn7l/stA0PMI=",
+            "MSILHash": "AtSopIUwZ72k4sHvoDNznlpJQ6C0pTDcdjFvVyfo9bE=",
             "HookCategory": "Item"
           }
         },
@@ -21575,7 +21439,7 @@
             "HookName": "OnFeedbackReported",
             "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "BasePlayer/<OnFeedbackReport>d__801",
+            "TypeName": "BasePlayer/<OnFeedbackReport>d__829",
             "Flagged": false,
             "Signature": {
               "Exposure": 0,
@@ -21583,7 +21447,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "puzjw8LnJmJniiWYWFRxUHT/avYAuc7KqAAezG1fqaI=",
+            "MSILHash": "lZcZbiyvuSOpJ4VkyXxP3ZtbRxNL6Zn+LqwuwqY3F40=",
             "HookCategory": "Player"
           }
         },
@@ -21598,7 +21462,7 @@
             "HookName": "OnFeedbackReported",
             "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "BasePlayer/<OnFeedbackReport>d__801",
+            "TypeName": "BasePlayer/<OnFeedbackReport>d__829",
             "Flagged": false,
             "Signature": {
               "Exposure": 0,
@@ -21606,7 +21470,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "puzjw8LnJmJniiWYWFRxUHT/avYAuc7KqAAezG1fqaI=",
+            "MSILHash": "lZcZbiyvuSOpJ4VkyXxP3ZtbRxNL6Zn+LqwuwqY3F40=",
             "BaseHookName": "OnFeedbackReported",
             "HookCategory": "_Patches"
           }
@@ -21623,7 +21487,7 @@
             "HookName": "OnPlayerReported",
             "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "BasePlayer/<OnPlayerReported>d__800",
+            "TypeName": "BasePlayer/<OnPlayerReported>d__828",
             "Flagged": false,
             "Signature": {
               "Exposure": 0,
@@ -21631,7 +21495,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "OQ94eU4lVXA5u01IRm6oTM16BIWwOLrBkEhJ6PVP7+E=",
+            "MSILHash": "KCJtxApb/Qva3HqJixt4YqVyS6ATVoixI/XLvc9vBu4=",
             "HookCategory": "Player"
           }
         },
@@ -21671,7 +21535,7 @@
             "HookName": "OnSteamInventoryUpdated",
             "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
-            "TypeName": "SteamInventory/<UpdateSteamInventory>d__11",
+            "TypeName": "SteamInventory/<UpdateSteamInventory>d__12",
             "Flagged": false,
             "Signature": {
               "Exposure": 0,
@@ -21679,7 +21543,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "CLkpMx3oKnRDSGrwO9mc8stQwoHr8rptzsX5QcVixNs=",
+            "MSILHash": "8ARVqylcItR7091pEH5F6iBY3AJAsrCI4O5YZHDxr6w=",
             "HookCategory": "Player"
           }
         },
@@ -22109,7 +21973,7 @@
                 "Network.Connection"
               ]
             },
-            "MSILHash": "Rr2d1DzxIZFrZ9b0jl/oR0XhSMf6CsG0GZp4SpYSGF8=",
+            "MSILHash": "tUvaLnK5hfLrq7+4TgeXpFNdNA9r7IV18j6zpV/tL7M=",
             "HookCategory": "Player"
           }
         },
@@ -22150,7 +22014,7 @@
                 "Network.Connection"
               ]
             },
-            "MSILHash": "Rr2d1DzxIZFrZ9b0jl/oR0XhSMf6CsG0GZp4SpYSGF8=",
+            "MSILHash": "tUvaLnK5hfLrq7+4TgeXpFNdNA9r7IV18j6zpV/tL7M=",
             "BaseHookName": "OnSignalBroadcast",
             "HookCategory": "_Patches"
           }
@@ -22547,7 +22411,7 @@
               {
                 "OpCode": "brtrue_s",
                 "OpType": "Instruction",
-                "Operand": 135
+                "Operand": 125
               }
             ],
             "HookTypeName": "Modify",
@@ -22562,7 +22426,7 @@
               "ReturnType": "System.Int32",
               "Parameters": []
             },
-            "MSILHash": "WTaZ7FmoDbXDGoxL8EoZWFyiLvpRctLJXqLlwPLWzmE=",
+            "MSILHash": "sXfEtKnYX6dJu7WRcTO8eVh3bLvPCHT4uyO7ylmPTs0=",
             "HookCategory": "Electronic"
           }
         },
@@ -22597,7 +22461,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "wAmR5bPWa4AvvKSUBwW/TbbrziVarPD6jyoWaDEB77g=",
+            "MSILHash": "hjIYfQ63EumzfqiUJPBJada56GzXo84C3aNe1RnoxkM=",
             "BaseHookName": "OnPlayerAttack [Projectile]",
             "HookCategory": "_Patches"
           }
@@ -22709,7 +22573,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 147,
+            "InjectionIndex": 152,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 3,
             "ArgumentString": "this",
@@ -22727,7 +22591,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "P2metTC5foHkhalxxej51RhDmwtTeDxJ5ZhHABv3khc=",
+            "MSILHash": "t4Cz7tNyvP7O+8y0vCHv+WKZpKtRI/A4cmdr/SsmO/s=",
             "HookCategory": "Apartments"
           }
         },
@@ -22777,7 +22641,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "Cz5F7MJq9BOqXb4NutOkU+yk3TEUHq4m0ti+QEoc/ao=",
+            "MSILHash": "Z0KnQdFKWpLHtdQmKAmvdPcsaZSGldbiepe04WBY12U=",
             "HookCategory": "Apartments"
           }
         },
@@ -22803,7 +22667,7 @@
                 "ApartmentSize"
               ]
             },
-            "MSILHash": "XTjrXz/KUs1sHmUxrZHMke6vwUuZahOoq2hiAfY6AfY=",
+            "MSILHash": "mHo3lW9aA/nsuNlPyIZ7ZPyPXQqyf3Ephd1zOj+HXwo=",
             "HookCategory": "Apartments"
           }
         },
@@ -22948,14 +22812,14 @@
                 "ApartmentSize"
               ]
             },
-            "MSILHash": "i4Bco3fmyQOk+nH/2u+C80N2/E4sBkGjrEwd/Z+SB7E=",
+            "MSILHash": "oR9qu6BYLBtWdx88QSes/WVU0rCcAJvq7R0dyix4X1g=",
             "HookCategory": "Apartments"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 94,
+            "InjectionIndex": 95,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": " l1, a0, a1, this",
@@ -22974,7 +22838,7 @@
                 "ApartmentSize"
               ]
             },
-            "MSILHash": "XTjrXz/KUs1sHmUxrZHMke6vwUuZahOoq2hiAfY6AfY=",
+            "MSILHash": "mHo3lW9aA/nsuNlPyIZ7ZPyPXQqyf3Ephd1zOj+HXwo=",
             "BaseHookName": "OnApartmentRoomUpgrade",
             "HookCategory": "Apartments"
           }
@@ -22982,7 +22846,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 50,
+            "InjectionIndex": 51,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": " l0, a0, a1, this",
@@ -23001,7 +22865,7 @@
                 "ApartmentSize"
               ]
             },
-            "MSILHash": "i4Bco3fmyQOk+nH/2u+C80N2/E4sBkGjrEwd/Z+SB7E=",
+            "MSILHash": "oR9qu6BYLBtWdx88QSes/WVU0rCcAJvq7R0dyix4X1g=",
             "BaseHookName": "OnApartmentRoomPurchase",
             "HookCategory": "Apartments"
           }
@@ -23009,7 +22873,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 112,
+            "InjectionIndex": 111,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "l1, a0, this",
@@ -23027,7 +22891,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "Cz5F7MJq9BOqXb4NutOkU+yk3TEUHq4m0ti+QEoc/ao=",
+            "MSILHash": "Z0KnQdFKWpLHtdQmKAmvdPcsaZSGldbiepe04WBY12U=",
             "BaseHookName": "OnApartmentRoomBreakInComplete",
             "HookCategory": "Apartments"
           }
@@ -23080,7 +22944,7 @@
                 "UnityEngine.Vector3"
               ]
             },
-            "MSILHash": "6iHcmysgqZFvISXPVi6grCF968KoAuHH0IFUeFCbLRM=",
+            "MSILHash": "Gs5vOH3eH00RcOdVSrlaX97AOZ1AjqQdEvxvunAZg6g=",
             "HookCategory": "Apartments"
           }
         },
@@ -23105,7 +22969,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "HD2yBKP8SB6tIGajCHdDIHV1HPIgKyWnZ7p0GtucxE4=",
+            "MSILHash": "/myp4/2ljobWpewGEAcbERGwN8m+56qkY9cpbyDryw8=",
             "HookCategory": "Apartments"
           }
         },
@@ -23137,7 +23001,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 54,
+            "InjectionIndex": 49,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "a0, l3",
@@ -23156,7 +23020,7 @@
                 "UnityEngine.Vector3"
               ]
             },
-            "MSILHash": "6iHcmysgqZFvISXPVi6grCF968KoAuHH0IFUeFCbLRM=",
+            "MSILHash": "Gs5vOH3eH00RcOdVSrlaX97AOZ1AjqQdEvxvunAZg6g=",
             "BaseHookName": "OnApartmentMasterKeyPurchase",
             "HookCategory": "Apartments"
           }
@@ -23164,13 +23028,13 @@
         {
           "Type": "Modify",
           "Hook": {
-            "InjectionIndex": 44,
+            "InjectionIndex": 39,
             "RemoveCount": 1,
             "Instructions": [
               {
                 "OpCode": "brfalse_s",
                 "OpType": "Instruction",
-                "Operand": 59
+                "Operand": 54
               }
             ],
             "HookTypeName": "Modify",
@@ -23188,7 +23052,7 @@
                 "UnityEngine.Vector3"
               ]
             },
-            "MSILHash": "6iHcmysgqZFvISXPVi6grCF968KoAuHH0IFUeFCbLRM=",
+            "MSILHash": "Gs5vOH3eH00RcOdVSrlaX97AOZ1AjqQdEvxvunAZg6g=",
             "BaseHookName": "OnApartmentMasterKeyPurchased",
             "HookCategory": "Apartments"
           }
@@ -23488,7 +23352,7 @@
                 "BaseEntity"
               ]
             },
-            "MSILHash": "0oXy5mNbhAWflKdPwVjzPS+5rR1jDh+mQwTFBGvxcCE=",
+            "MSILHash": "h7uWKWyIrIuL5nLXDe93xyOrD8nB2vSrFx32KfDrK5c=",
             "HookCategory": "Animal"
           }
         },
@@ -26835,25 +26699,6 @@
           "MSILHash": ""
         },
         {
-          "Name": "BaseNpc::playerTargetDecisionStartTime",
-          "AssemblyName": "Assembly-CSharp.dll",
-          "TypeName": "BaseNpc",
-          "Type": 0,
-          "TargetExposure": [
-            2
-          ],
-          "Flagged": false,
-          "Signature": {
-            "Exposure": [
-              0
-            ],
-            "Name": "playerTargetDecisionStartTime",
-            "FullTypeName": "System.Single BaseNpc::playerTargetDecisionStartTime",
-            "Parameters": []
-          },
-          "MSILHash": ""
-        },
-        {
           "Name": "BaseNetworkable/EntityRealm::entityList",
           "AssemblyName": "Assembly-CSharp.dll",
           "TypeName": "BaseNetworkable/EntityRealm",
@@ -27867,26 +27712,6 @@
           "MSILHash": ""
         },
         {
-          "Name": "GrowableEntity::startingHealth",
-          "AssemblyName": "Assembly-CSharp.dll",
-          "TypeName": "GrowableEntity",
-          "Type": 0,
-          "TargetExposure": [
-            2,
-            4
-          ],
-          "Flagged": false,
-          "Signature": {
-            "Exposure": [
-              0
-            ],
-            "Name": "startingHealth",
-            "FullTypeName": "System.Single GrowableEntity::startingHealth",
-            "Parameters": []
-          },
-          "MSILHash": ""
-        },
-        {
           "Name": "GrowableEntity::waterGeneRequirementMultiplier",
           "AssemblyName": "Assembly-CSharp.dll",
           "TypeName": "GrowableEntity",
@@ -28785,69 +28610,6 @@
             ]
           },
           "MSILHash": "txVwqoInpJFFkihF9aaY63Vao6z0LII+X7WGIJ+ICXc="
-        },
-        {
-          "Name": "AITraversalArea::InterestedInObject",
-          "AssemblyName": "Assembly-CSharp.dll",
-          "TypeName": "AITraversalArea",
-          "Type": 1,
-          "TargetExposure": [
-            2
-          ],
-          "Flagged": false,
-          "Signature": {
-            "Exposure": [
-              3
-            ],
-            "Name": "InterestedInObject",
-            "FullTypeName": "UnityEngine.GameObject",
-            "Parameters": [
-              "UnityEngine.GameObject"
-            ]
-          },
-          "MSILHash": "DHuT+Ng3xLmtW3qXrAxvpxbSp4UYI9kfKfRuyFKTr9E="
-        },
-        {
-          "Name": "AITraversalArea::OnEntityEnter",
-          "AssemblyName": "Assembly-CSharp.dll",
-          "TypeName": "AITraversalArea",
-          "Type": 1,
-          "TargetExposure": [
-            2
-          ],
-          "Flagged": false,
-          "Signature": {
-            "Exposure": [
-              3
-            ],
-            "Name": "OnEntityEnter",
-            "FullTypeName": "System.Void",
-            "Parameters": [
-              "BaseEntity"
-            ]
-          },
-          "MSILHash": "VkuJIcK+Lmq7xM6VUckZHyLTEeTkCKelZ80YsJBbVIs="
-        },
-        {
-          "Name": "AITraversalArea::OnEntityLeave",
-          "AssemblyName": "Assembly-CSharp.dll",
-          "TypeName": "AITraversalArea",
-          "Type": 1,
-          "TargetExposure": [
-            2
-          ],
-          "Flagged": false,
-          "Signature": {
-            "Exposure": [
-              3
-            ],
-            "Name": "OnEntityLeave",
-            "FullTypeName": "System.Void",
-            "Parameters": [
-              "BaseEntity"
-            ]
-          },
-          "MSILHash": "TaSGxLvF/ybAYVcjV6Wfi/iwVtaaSuMyCFFEdXPkO5k="
         },
         {
           "Name": "DirectionalDamageTrigger::InterestedInObject",
@@ -50892,27 +50654,6 @@
             "Parameters": []
           },
           "MSILHash": ""
-        },
-        {
-          "Name": "PlayerInventory::AddBackpackContentsToList",
-          "AssemblyName": "Assembly-CSharp.dll",
-          "TypeName": "PlayerInventory",
-          "Type": 1,
-          "TargetExposure": [
-            2
-          ],
-          "Flagged": false,
-          "Signature": {
-            "Exposure": [
-              0
-            ],
-            "Name": "AddBackpackContentsToList",
-            "FullTypeName": "System.Void",
-            "Parameters": [
-              "System.Collections.Generic.List`1<Item>"
-            ]
-          },
-          "MSILHash": "StRzOgoKrMiSA4xq1HX97RPpnPGzkQ3rpT2KWnIlaBM="
         },
         {
           "Name": "PlayerInventory::OnContentsDirty",

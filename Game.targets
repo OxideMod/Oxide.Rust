@@ -3,7 +3,10 @@
     <CopyLocalLockFileAssemblies>True</CopyLocalLockFileAssemblies>
     <TargetPlatform Condition="!$(GamePlatform.Contains(';'))">$(GamePlatform)</TargetPlatform>
     <TargetPlatform Condition="$(GamePlatform.Contains(';'))">$(GamePlatform.Split(';')[0])</TargetPlatform>
-    <AssemblySearchPaths>$(AssemblySearchPaths);Dependencies;Dependencies\$(TargetPlatform)\$(ManagedDir)</AssemblySearchPaths>
+    <GameFilesDir>Dependencies\$(TargetPlatform)\$(ManagedDir)</GameFilesDir>
+    <AssemblySearchPaths>$(AssemblySearchPaths);Dependencies;$(GameFilesDir)</AssemblySearchPaths>
+    <BundleCoreDir Condition="'$(BundleCoreDir)' == ''">$(ManagedDir)</BundleCoreDir>
+    <BundlePatchedDir Condition="'$(BundlePatchedDir)' == ''">$(ManagedDir)</BundlePatchedDir>
   </PropertyGroup>
   <Target Name="BeforeBuild">
     <PropertyGroup>
@@ -19,6 +22,25 @@
     <Message Text="Setting up environment for $(TargetPlatform)..." Importance="High" />
     <Exec Command="$(SteamCommand) -game_name $(GameName) -dotnet $(TargetFramework) -target_dir $(TargetDir) -managed_dir $(ManagedDir) $(PlatformArg) $(DeobfArg) $(AppIdArg) $(BranchArg) $(DepotArg) $(LoginArg) $(ReferencesOverrideArg)" />
   </Target>
+  <PropertyGroup Condition="'$(Publicize)' != ''">
+    <PublicizeToolVersion>2.0.1-develop</PublicizeToolVersion>
+    <PublicizeInput Condition="'$(PublicizeInput)' == ''">$(MSBuildProjectDirectory)\$(GameFilesDir)</PublicizeInput>
+    <PublicizeOutput Condition="'$(PublicizeOutput)' == ''">$(MSBuildProjectDirectory)\Dependencies\$(TargetPlatform)\Publicized</PublicizeOutput>
+  </PropertyGroup>
+  <ItemGroup>
+    <PublicizeAssembly Include="$(Publicize)" />
+    <PackageDownload Include="Oxide.Publicize.CLI" Version="[$(PublicizeToolVersion)]" Condition="'$(Publicize)' != ''" />
+  </ItemGroup>
+  <Target Name="PublicizeReferences" AfterTargets="BeforeBuild" Condition="'$(Publicize)' != ''" Inputs="@(PublicizeAssembly->'$(PublicizeInput)\%(Identity).dll')" Outputs="@(PublicizeAssembly->'$(PublicizeOutput)\%(Identity).dll')">
+    <Exec Command="dotnet &quot;$(NuGetPackageRoot)\oxide.publicize.cli\$(PublicizeToolVersion)\tools\net11.0\any\Oxide.Publicize.CLI.dll&quot; --input &quot;$(PublicizeInput)&quot; --output &quot;$(PublicizeOutput)&quot; --assemblies @(PublicizeAssembly, ',')" />
+  </Target>
+  <Target Name="AddAccessCheckAttributes" BeforeTargets="CoreGenerateAssemblyInfo" Condition="'$(Publicize)' != ''">
+    <ItemGroup>
+      <AssemblyAttribute Include="System.Runtime.CompilerServices.IgnoresAccessChecksToAttribute">
+        <_Parameter1>%(PublicizeAssembly.Identity)</_Parameter1>
+      </AssemblyAttribute>
+    </ItemGroup>
+  </Target>
   <Target Name="ChangeAliasesOfStrongNameAssemblies" BeforeTargets="FindReferenceAssembliesForReferences;ResolveReferences">
     <ItemGroup>
       <ReferencePath Condition="'%(FileName)' == 'Oxide.References'">
@@ -28,26 +50,23 @@
   </Target>
   <Target Name="AfterBuild">
     <ItemGroup>
-      <CoreFiles Include="$(TargetDir)\Oxide*.dll" />
+      <CoreFiles Include="$(TargetDir)\Oxide*.dll" Exclude="@(PatchedFiles)" />
       <ContentFiles Include="$(NuGetPackageRoot)\oxide.references\**\lib\any\$(TargetFramework)\*.*" />
       <ContentFiles Include="$(NuGetPackageRoot)\oxide.core\**\lib\$(TargetFramework)\*.*" />
       <ContentFiles Include="$(NuGetPackageRoot)\oxide.csharp\**\lib\any\*.*; $(NuGetPackageRoot)\oxide.csharp\**\lib\$(TargetFramework)\*.*" />
       <ContentFiles Include="$(NuGetPackageRoot)\oxide.mysql\**\lib\$(TargetFramework)\Oxide.MySql.dll" />
       <ContentFiles Include="$(NuGetPackageRoot)\oxide.sqlite\**\lib\any\*.*; $(NuGetPackageRoot)\oxide.sqlite\**\lib\$(TargetFramework)\*.*" />
       <ContentFiles Include="$(ProjectDir)\Dependencies\Base\*.dll" />
-      <ContentX64Files Include="$(NuGetPackageRoot)\oxide.references\**\lib\any\x64\*.*; $(NuGetPackageRoot)\oxide.sqlite\**\lib\any\x64\*.*" />
-      <ContentX86Files Include="$(NuGetPackageRoot)\oxide.references\**\lib\any\x86\*.*; $(NuGetPackageRoot)\oxide.sqlite\**\lib\any\x86\*.*" />
+      <ContentX64Files Include="$(NuGetPackageRoot)\oxide.sqlite\**\lib\any\x64\*.*" />
     </ItemGroup>
     <Message Condition="'@(CoreFiles)' != ''" Text="Bundling core files: @(CoreFiles->'%(Filename)%(Extension)', ', ')" Importance="High" />
-    <Copy SourceFiles="@(CoreFiles)" DestinationFiles="@(CoreFiles->'$(ProjectDir)\bin\Bundle\$(PackageId)\$(ManagedDir)\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(CoreFiles)" DestinationFiles="@(CoreFiles->'$(ProjectDir)\bin\Bundle\$(PackageId)\$(BundleCoreDir)\%(RecursiveDir)%(Filename)%(Extension)')" />
     <Message Condition="'@(PatchedFiles)' != ''" Text="Bundling patched files: @(PatchedFiles->'%(Filename)%(Extension)', ', ')" Importance="High" />
-    <Copy SourceFiles="@(PatchedFiles)" DestinationFiles="@(PatchedFiles->'$(ProjectDir)\bin\Bundle\$(PackageId)\$(ManagedDir)\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(PatchedFiles)" DestinationFiles="@(PatchedFiles->'$(ProjectDir)\bin\Bundle\$(PackageId)\$(BundlePatchedDir)\%(RecursiveDir)%(Filename)%(Extension)')" />
     <Message Condition="'@(ContentFiles)' != ''" Text="Bundling reference files: @(ContentFiles->'%(Filename)%(Extension)', ', ')" Importance="High" />
-    <Copy SourceFiles="@(ContentFiles)" DestinationFiles="@(ContentFiles->'$(ProjectDir)\bin\Bundle\$(PackageId)\$(ManagedDir)\%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(ContentFiles)" DestinationFiles="@(ContentFiles->'$(ProjectDir)\bin\Bundle\$(PackageId)\$(BundleCoreDir)\%(Filename)%(Extension)')" />
     <Message Condition="'@(ContentX64Files)' != ''" Text="Bundling reference files: @(ContentX64Files->'%(Filename)%(Extension)', ', ')" Importance="High" />
-    <Copy SourceFiles="@(ContentX64Files)" DestinationFiles="@(ContentX64Files->'$(ProjectDir)\bin\Bundle\$(PackageId)\$(ManagedDir)\x64\%(Filename)%(Extension)')" />
-    <Message Condition="'@(ContentX86Files)' != ''" Text="Bundling reference files: @(ContentX86Files->'%(Filename)%(Extension)', ', ')" Importance="High" />
-    <Copy SourceFiles="@(ContentX86Files)" DestinationFiles="@(ContentX86Files->'$(ProjectDir)\bin\Bundle\$(PackageId)\$(ManagedDir)\x86\%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(ContentX64Files)" DestinationFiles="@(ContentX64Files->'$(ProjectDir)\bin\Bundle\$(PackageId)\$(BundleCoreDir)\x64\%(Filename)%(Extension)')" />
     <!--<Exec Command="pdb2mdb %(PatchedFiles.Identity)" IgnoreExitCode="true" Condition="'$(Configuration)' == 'Debug' AND '$(OS)' == 'Windows_NT'" />-->
   </Target>
   <Target Name="LocalDeploy" AfterTargets="AfterBuild" Condition="Exists('..\.deploy') AND $(GamePlatform.Contains('windows'))">

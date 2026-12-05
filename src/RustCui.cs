@@ -10,8 +10,9 @@ using Oxide.Pooling;
 using References::Newtonsoft.Json;
 using References::Newtonsoft.Json.Converters;
 using References::Newtonsoft.Json.Linq;
+using Ferrite;
+using Ferrite.UI;
 using UnityEngine;
-using UnityEngine.UI;
 
 namespace Oxide.Game.Rust.Cui
 {

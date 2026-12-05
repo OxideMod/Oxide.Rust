@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
-using System.Text.RegularExpressions;
 using Facepunch;
 using Network;
 using Oxide.Core;
@@ -15,8 +14,6 @@ namespace Oxide.Game.Rust.Libraries
     public class Player : Library
     {
         #region Initialization
-
-        private static readonly string ipPattern = @":{1}[0-9]{1}\d*";
 
         internal readonly Permission permission = Interface.Oxide.GetLibrary<Permission>();
 
@@ -44,7 +41,7 @@ namespace Oxide.Game.Rust.Libraries
         /// <summary>
         /// Gets the player's IP address
         /// </summary>
-        public string Address(Network.Connection connection) => Regex.Replace(connection.ipaddress, ipPattern, "");
+        public string Address(Network.Connection connection) => RustCore.StripAddressPort(connection.ipaddress);
 
         /// <summary>
         /// Gets the player's IP address

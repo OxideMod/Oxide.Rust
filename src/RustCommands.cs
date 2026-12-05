@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
+using System.Text;
 using Oxide.Core;
 using Oxide.Core.Libraries.Covalence;
 using Oxide.Core.Plugins;
@@ -323,19 +324,20 @@ namespace Oxide.Game.Rust
                 return;
             }
 
-            string output = $"Listing {loadedPlugins.Length + unloadedPluginErrors.Count} plugins:"; // TODO: Localization
+            StringBuilder output = new StringBuilder(); // TODO: Localization
+            output.Append($"Listing {totalPluginCount} plugins:");
             int number = 1;
             foreach (Plugin plugin in loadedPlugins.Where(p => p.Filename != null))
             {
-                output += $"\n  {number++:00} \"{plugin.Title}\" ({plugin.Version}) by {plugin.Author} ({plugin.TotalHookTime:0.00}s / {FormatBytes(plugin.TotalHookMemory)}) - {plugin.Filename.Basename()}";
+                output.Append($"\n  {number++:00} \"{plugin.Title}\" ({plugin.Version}) by {plugin.Author} ({plugin.TotalHookTime:0.00}s / {FormatBytes(plugin.TotalHookMemory)}) - {plugin.Filename.Basename()}");
             }
 
             foreach (string pluginName in unloadedPluginErrors.Keys)
             {
-                output += $"\n  {number++:00} {pluginName} - {unloadedPluginErrors[pluginName]}";
+                output.Append($"\n  {number++:00} {pluginName} - {unloadedPluginErrors[pluginName]}");
             }
 
-            player.Reply(output);
+            player.Reply(output.ToString());
         }
 
         private static string FormatBytes(long bytes)

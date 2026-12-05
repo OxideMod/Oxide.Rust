@@ -5,7 +5,6 @@ using System.Linq;
 using System.Net;
 using System.Reflection;
 using System.Text;
-using System.Text.RegularExpressions;
 using ConVar;
 using Network;
 using Oxide.Core;
@@ -26,9 +25,71 @@ namespace Oxide.Game.Rust
     public partial class RustCore
     {
         internal bool isPlayerTakingDamage;
-        internal static string ipPattern = @":{1}[0-9]{1}\d*";
 
         private static readonly DateTime Eoy = new DateTime(2026, 12, 31);
+        private static readonly Oxide.Pooling.IArrayPool<object> HookArrayPool = Oxide.Pooling.ArrayPool<object>.Shared;
+
+        internal static string StripAddressPort(string address)
+        {
+            if (string.IsNullOrEmpty(address))
+            {
+                return address;
+            }
+
+            int lastColon = address.LastIndexOf(':');
+            if (lastColon < 0 || lastColon == address.Length - 1)
+            {
+                return address;
+            }
+
+            for (int i = lastColon + 1; i < address.Length; i++)
+            {
+                char c = address[i];
+                if (c < '0' || c > '9')
+                {
+                    return address;
+                }
+            }
+
+            return address.Substring(0, lastColon);
+        }
+
+        internal static string StripTags(string value)
+        {
+            if (string.IsNullOrEmpty(value))
+            {
+                return value;
+            }
+
+            int open = value.IndexOf('<');
+            if (open < 0)
+            {
+                return value;
+            }
+
+            StringBuilder result = new StringBuilder(value.Length);
+            int index = 0;
+            while (open >= 0)
+            {
+                int close = value.IndexOf('>', open + 1);
+                if (close < 0)
+                {
+                    break;
+                }
+
+                result.Append(value, index, open - index);
+                index = close + 1;
+                open = value.IndexOf('<', index);
+            }
+
+            if (index == 0)
+            {
+                return value;
+            }
+
+            result.Append(value, index, value.Length - index);
+            return result.ToString();
+        }
 
         #region Entity Hooks
 
@@ -158,9 +219,18 @@ namespace Oxide.Game.Rust
         [HookMethod("IOnLoseCondition")]
         private object IOnLoseCondition(Item item, float amount)
         {
-            object[] arguments = { item, amount };
-            Interface.CallHook("OnLoseCondition", arguments);
-            amount = (float)arguments[1];
+            object[] arguments = HookArrayPool.Take(2);
+            arguments[0] = item;
+            arguments[1] = amount;
+            try
+            {
+                Interface.CallHook("OnLoseCondition", arguments);
+                amount = (float)arguments[1];
+            }
+            finally
+            {
+                HookArrayPool.Return(arguments);
+            }
             float condition = item.condition;
             item.condition -= amount;
             if (item.condition <= 0f && item.condition < condition)
@@ -278,7 +348,7 @@ namespace Oxide.Game.Rust
         {
             string playerName = connection.username;
             string connectionId = connection.userid.ToString();
-            string connectionIp = Regex.Replace(connection.ipaddress, ipPattern, "");
+            string connectionIp = StripAddressPort(connection.ipaddress);
             uint authLevel = connection.authLevel;
 
             // Update name and groups with permissions
@@ -469,7 +539,7 @@ namespace Oxide.Game.Rust
         [HookMethod("OnClientAuth")]
         private void OnClientAuth(Connection connection)
         {
-            connection.username = Regex.Replace(connection.username, @"<[^>]*>", string.Empty);
+            connection.username = StripTags(connection.username);
         }
 
         /// <summary>
@@ -613,7 +683,16 @@ namespace Oxide.Game.Rust
                 if (fullCommand.Length >= 1)
                 {
                     string cmd = fullCommand[0].ToLower();
-                    string[] args = fullCommand.Skip(1).ToArray();
+                    string[] args;
+                    if (fullCommand.Length > 1)
+                    {
+                        args = new string[fullCommand.Length - 1];
+                        Array.Copy(fullCommand, 1, args, 0, args.Length);
+                    }
+                    else
+                    {
+                        args = Array.Empty<string>();
+                    }
 
                     if (Interface.CallHook("OnRconCommand", ipAddress, cmd, args) != null)
                     {

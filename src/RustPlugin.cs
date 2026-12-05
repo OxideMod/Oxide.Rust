@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Reflection;
 using Oxide.Core;
 using Oxide.Core.Plugins;
@@ -15,12 +16,19 @@ namespace Oxide.Plugins
         protected Player Player = Interface.Oxide.GetLibrary<Player>();
         protected Server Server = Interface.Oxide.GetLibrary<Server>();
 
+        private sealed class OnlinePlayerTypeInfo
+        {
+            public ConstructorInfo Constructor;
+            public FieldInfo PlayerField;
+        }
+
+        private readonly Dictionary<Type, OnlinePlayerTypeInfo> onlinePlayerTypeCache = new Dictionary<Type, OnlinePlayerTypeInfo>();
+
         public override void HandleAddedToManager(PluginManager manager)
         {
             foreach (FieldInfo field in GetType().GetFields(BindingFlags.NonPublic | BindingFlags.Instance))
             {
-                object[] attributes = field.GetCustomAttributes(typeof(OnlinePlayersAttribute), true);
-                if (attributes.Length > 0)
+                if (field.GetCustomAttribute<OnlinePlayersAttribute>(true) != null)
                 {
                     PluginFieldInfo pluginField = new PluginFieldInfo(this, field);
                     if (pluginField.GenericArguments.Length != 2 || pluginField.GenericArguments[0] != typeof(BasePlayer))
@@ -54,24 +62,17 @@ namespace Oxide.Plugins
 
             foreach (MethodInfo method in GetType().GetMethods(BindingFlags.NonPublic | BindingFlags.Instance))
             {
-                object[] attributes = method.GetCustomAttributes(typeof(ConsoleCommandAttribute), true);
-                if (attributes.Length > 0)
+                ConsoleCommandAttribute consoleCommand = method.GetCustomAttribute<ConsoleCommandAttribute>(true);
+                if (consoleCommand != null)
                 {
-                    if (attributes[0] is ConsoleCommandAttribute attribute)
-                    {
-                        cmd.AddConsoleCommand(attribute.Command, this, method.Name);
-                    }
-
+                    cmd.AddConsoleCommand(consoleCommand.Command, this, method.Name);
                     continue;
                 }
 
-                attributes = method.GetCustomAttributes(typeof(ChatCommandAttribute), true);
-                if (attributes.Length > 0)
+                ChatCommandAttribute chatCommand = method.GetCustomAttribute<ChatCommandAttribute>(true);
+                if (chatCommand != null)
                 {
-                    if (attributes[0] is ChatCommandAttribute attribute)
-                    {
-                        cmd.AddChatCommand(attribute.Command, this, method.Name);
-                    }
+                    cmd.AddChatCommand(chatCommand.Command, this, method.Name);
                 }
             }
 
@@ -107,8 +108,18 @@ namespace Oxide.Plugins
             foreach (PluginFieldInfo pluginField in onlinePlayerFields)
             {
                 Type type = pluginField.GenericArguments[1];
-                object onlinePlayer = type.GetConstructor(new[] { typeof(BasePlayer) }) == null ? Activator.CreateInstance(type) : Activator.CreateInstance(type, (object)player);
-                type.GetField("Player").SetValue(onlinePlayer, player);
+                if (!onlinePlayerTypeCache.TryGetValue(type, out OnlinePlayerTypeInfo typeInfo))
+                {
+                    typeInfo = new OnlinePlayerTypeInfo
+                    {
+                        Constructor = type.GetConstructor(new[] { typeof(BasePlayer) }),
+                        PlayerField = type.GetField("Player")
+                    };
+                    onlinePlayerTypeCache[type] = typeInfo;
+                }
+
+                object onlinePlayer = typeInfo.Constructor == null ? Activator.CreateInstance(type) : typeInfo.Constructor.Invoke(new object[] { player });
+                typeInfo.PlayerField.SetValue(onlinePlayer, player);
                 pluginField.Call("Add", player, onlinePlayer);
             }
         }

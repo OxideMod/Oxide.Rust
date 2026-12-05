@@ -58,8 +58,9 @@ namespace Oxide.Game.Rust.Libraries.Covalence
 
         internal void PlayerConnected(BasePlayer player)
         {
-            allPlayers[player.UserIDString] = new RustPlayer(player);
-            connectedPlayers[player.UserIDString] = new RustPlayer(player);
+            RustPlayer rustPlayer = new RustPlayer(player);
+            allPlayers[player.UserIDString] = rustPlayer;
+            connectedPlayers[player.UserIDString] = rustPlayer;
         }
 
         internal void PlayerDisconnected(BasePlayer player) => connectedPlayers.Remove(player.UserIDString);
@@ -72,13 +73,13 @@ namespace Oxide.Game.Rust.Libraries.Covalence
         /// Gets all players
         /// </summary>
         /// <returns></returns>
-        public IEnumerable<IPlayer> All => allPlayers.Values.Cast<IPlayer>();
+        public IEnumerable<IPlayer> All => allPlayers.Values;
 
         /// <summary>
         /// Gets all connected players
         /// </summary>
         /// <returns></returns>
-        public IEnumerable<IPlayer> Connected => connectedPlayers.Values.Cast<IPlayer>();
+        public IEnumerable<IPlayer> Connected => connectedPlayers.Values;
 
         /// <summary>
         /// Gets all sleeping players

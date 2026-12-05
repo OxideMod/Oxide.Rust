@@ -72,7 +72,7 @@ namespace Oxide.Game.Rust.Cui
             resources.Serializer.Serialize(resources.JsonWriter, elements);
             resources.JsonWriter.Flush();
 
-            return resources.StringBuilder.ToString().Replace("\\n", "\n");
+            return resources.StringBuilder.Replace("\\n", "\n").ToString();
         }
 
         public static List<CuiElement> FromJson(string json) => JsonConvert.DeserializeObject<List<CuiElement>>(json);

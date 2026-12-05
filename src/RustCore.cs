@@ -45,7 +45,7 @@ namespace Oxide.Game.Rust
         internal readonly RustExtension Extension;
 
         // Commands that a plugin can't override
-        internal static IEnumerable<string> RestrictedCommands => new[]
+        internal static readonly HashSet<string> RestrictedCommands = new HashSet<string>
         {
             "ownerid", "moderatorid", "removeowner", "removemoderator"
         };

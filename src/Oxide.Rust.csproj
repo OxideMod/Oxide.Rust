@@ -11,19 +11,22 @@
     <PackageIconUrl>icon.png</PackageIconUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>$(RepositoryUrl)</PackageProjectUrl>
-    <TargetFramework>net48</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <SteamAppId>258550</SteamAppId>
-    <SteamBranch>public</SteamBranch>
+    <SteamBranch>new-engine</SteamBranch>
     <SteamLogin>anonymous</SteamLogin>
     <GamePlatform>windows;linux</GamePlatform>
     <GameExe>RustDedicated.exe;RustDedicated</GameExe>
-    <ManagedDir>RustDedicated_Data/Managed</ManagedDir>
+    <ManagedDir>bin</ManagedDir>
     <NoWarn>NU1701</NoWarn>
     <GitBranch />
-    <ReferencesOverride>regex:Managed/(.*).dll</ReferencesOverride>
+    <ReferencesOverride>regex:bin/([\w.-]+/shared/[\w.]+/[\w.]+/)?[\w.-]+\.dll</ReferencesOverride>
     <LangVersion>Latest</LangVersion>
     <Nullable>enable</Nullable>
+    <Publicize>Assembly-CSharp;Facepunch.Console</Publicize>
+    <BundleCoreDir>oxide\.oxide</BundleCoreDir>
+    <BundlePatchedDir>bin</BundlePatchedDir>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Oxide.References" Version="2.0.3818-develop" />
@@ -32,42 +35,20 @@
     <PackageReference Include="Oxide.CSharp" Version="2.0.4167-develop" />
     <PackageReference Include="Oxide.MySql" Version="2.0.3792-develop" />
     <PackageReference Include="Oxide.SQLite" Version="2.0.3814-develop" />
-    <PackageReference Include="Oxide.Unity" Version="2.0.3785-develop" />
-    <Reference Include="Assembly-CSharp" />
-    <Reference Include="Assembly-CSharp-firstpass" />
-    <Reference Include="BoomlagoonJSON" />
-    <Reference Include="Facepunch.Console" />
-    <Reference Include="Facepunch.Network" />
-    <Reference Include="Facepunch.Rcon" />
-    <Reference Include="Facepunch.Sqlite" />
-    <Reference Include="Facepunch.System" />
-    <Reference Include="Facepunch.Unity" />
-    <Reference Include="Facepunch.UnityEngine" />
-    <Reference Include="Fleck" />
-    <Reference Include="mscorlib">
-      <HintPath>Dependencies\$(TargetPlatform)\$(ManagedDir)\mscorlib.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="Rust.Clans" />
-    <Reference Include="Rust.Clans.Local" />
-    <Reference Include="Rust.Data" />
-    <Reference Include="Rust.Global" />
-    <Reference Include="Rust.Platform.Common" />
-    <Reference Include="System" />
-    <Reference Include="UnityEngine" />
-    <Reference Include="UnityEngine.CoreModule" />
-    <Reference Include="UnityEngine.PhysicsModule" />
-    <Reference Include="UnityEngine.TextRenderingModule" />
-    <Reference Include="UnityEngine.UI" />
-    <Reference Condition="'$(GamePlatform)' == 'linux'" Include="Facepunch.Steamworks.Posix" />
-    <Reference Condition="'$(GamePlatform)' != 'linux'" Include="Facepunch.Steamworks.Win64" />
+    <PackageReference Include="Oxide.Ferrite" Version="2.0.2-develop" />
+    <PackageReference Include="Oxide.Rust.Bootstrap" Version="2.0.1-develop" />
+    <PackageDownload Include="JetBrains.Annotations" Version="[2026.2.0]" />
+  </ItemGroup>
+  <ItemGroup>
+    <ContentFiles Include="$(NuGetPackageRoot)\jetbrains.annotations\2026.2.0\lib\netstandard2.0\JetBrains.Annotations.dll" />
+  </ItemGroup>
+  <ItemGroup>
     <None Include="..\resources\icon.png" Pack="true" PackagePath="\" />
     <None Remove="Bundle\**; dependencies\**; *.config; *.opj" />
   </ItemGroup>
   <ItemGroup>
-    <PatchedFiles
-      Include="$(TargetDir)\Assembly-CSharp.dll; $(TargetDir)\Facepunch.Console.dll; $(TargetDir)\Facepunch.Network.dll; $(TargetDir)\Facepunch.Rcon.dll; $(TargetDir)\Facepunch.Sqlite.dll; $(TargetDir)\Facepunch.UnityEngine.dll; $(TargetDir)\Rust.Clans.Local.dll"
-    />
+    <PatchedAssembly Include="Assembly-CSharp;Facepunch.Console;Facepunch.Network;Facepunch.Rcon;Facepunch.Sqlite;Facepunch.UnityEngine;Rust.Clans.Local" />
+    <PatchedFiles Include="@(PatchedAssembly->'$(GameFilesDir)\%(Identity).dll');$(TargetDir)\Oxide.Rust.Bootstrap.dll" />
   </ItemGroup>
   <Target Name="AddGitBranchMeta" BeforeTargets="CoreGenerateAssemblyInfo">
     <Exec Command="git name-rev --name-only HEAD" WorkingDirectory="$(MSBuildProjectDirectory)" ConsoleToMSBuild="True">
@@ -78,6 +59,15 @@
         <_Parameter1>GitBranch</_Parameter1>
         <_Parameter2>$(GitBranch)</_Parameter2>
       </AssemblyAttribute>
+    </ItemGroup>
+  </Target>
+  <Target Name="AddServerReferences" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <ServerRuntimeFile Include="$(GameFilesDir)\*\shared\Microsoft.NETCore.App\*\*.dll" />
+      <Reference Include="$(GameFilesDir)\*.dll" Exclude="@(ServerRuntimeFile->'$(GameFilesDir)\%(Filename)%(Extension)');$(GameFilesDir)\*_Original.dll;$(GameFilesDir)\0Harmony.dll;$(GameFilesDir)\Assembly-CSharp.dll;$(GameFilesDir)\Facepunch.Console.dll;$(GameFilesDir)\Newtonsoft.Json.dll;$(GameFilesDir)\Mono.Cecil*.dll;$(GameFilesDir)\Facepunch.Steamworks.*.dll;$(GameFilesDir)\System.*.dll;$(GameFilesDir)\Microsoft.*.dll;$(GameFilesDir)\ferrite-*.dll;$(GameFilesDir)\Oxide.*.dll" Private="false" />
+      <Reference Include="$(GameFilesDir)\Facepunch.Steamworks.Posix.dll" Condition="'$(TargetPlatform)' == 'linux'" Private="false" />
+      <Reference Include="$(GameFilesDir)\Facepunch.Steamworks.Win64.dll" Condition="'$(TargetPlatform)' != 'linux'" Private="false" />
+      <Reference Include="$(PublicizeOutput)\*.dll" Private="false" />
     </ItemGroup>
   </Target>
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />

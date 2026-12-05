@@ -320,9 +320,14 @@ function Start-Patcher {
     # Attempt to patch game using the patcher
     try {
         if ($IsLinux) {
-            Start-Process mono -WorkingDirectory $managed_dir -ArgumentList "$patcher_exe -c -p `"$managed_dir`" $patcher_file" -NoNewWindow -Wait
+            $patcher = Start-Process mono -WorkingDirectory $managed_dir -ArgumentList "$patcher_exe -c -strict -p `"$managed_dir`" $patcher_file" -NoNewWindow -Wait -PassThru
         } elseif ($IsWindows) {
-            Start-Process $patcher_exe -WorkingDirectory $managed_dir -ArgumentList "-c -p `"$managed_dir`" -docs $docs_dir/docs.json $patcher_file" -NoNewWindow -Wait
+            $patcher = Start-Process $patcher_exe -WorkingDirectory $managed_dir -ArgumentList "-c -strict -p `"$managed_dir`" -docs $docs_dir/docs.json $patcher_file" -NoNewWindow -Wait -PassThru
+        }
+
+        if ($patcher.ExitCode -ne 0) {
+            Write-Host "Error: The patcher reported skipped or failed patches"
+            exit 1
         }
     } catch {
         Write-Host "Error: Could not start or complete patching process"

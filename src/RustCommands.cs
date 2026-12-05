@@ -232,7 +232,7 @@ namespace Oxide.Game.Rust
             }
             catch (CultureNotFoundException)
             {
-                player.Reply(lang.GetMessage("InvalidLanguageName", this, player.Id), languageName);
+                player.Reply(string.Format(lang.GetMessage("InvalidLanguageName", this, player.Id), languageName));
                 return;
             }
 

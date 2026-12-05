@@ -23541,14 +23541,27 @@
           }
         },
         {
-          "Type": "Simple",
+          "Type": "Modify",
           "Hook": {
-            "InjectionIndex": 109,
-            "ReturnBehavior": 0,
-            "ArgumentBehavior": 4,
-            "ArgumentString": "this, a0, l1",
-            "HookTypeName": "Simple",
-            "Name": "OnCowMilked",
+            "InjectionIndex": 84,
+            "RemoveCount": 0,
+            "Instructions": [
+              {
+                "OpCode": "ldloc_1",
+                "OpType": "None"
+              },
+              {
+                "OpCode": "ldfld",
+                "OpType": "Field",
+                "Operand": "Assembly-CSharp|Item|amount"
+              },
+              {
+                "OpCode": "stloc_3",
+                "OpType": "None"
+              }
+            ],
+            "HookTypeName": "Modify",
+            "Name": "OnCowMilked [patch]",
             "HookName": "OnCowMilked",
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Rust.Ai.Gen2.Cow",
@@ -23563,6 +23576,266 @@
             },
             "MSILHash": "tMB72YLcPt6e68I+k2bAXGAd5l+44ZYieMW+530NEek=",
             "BaseHookName": "OnCowMilk [patch 2]",
+            "HookCategory": "Animal"
+          }
+        },
+        {
+          "Type": "Simple",
+          "Hook": {
+            "InjectionIndex": 112,
+            "ReturnBehavior": 0,
+            "ArgumentBehavior": 4,
+            "ArgumentString": "this, a0, l1, l3",
+            "HookTypeName": "Simple",
+            "Name": "OnCowMilked",
+            "HookName": "OnCowMilked",
+            "HookDescription": "",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.Cow",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 2,
+              "Name": "TryMilk",
+              "ReturnType": "System.Boolean",
+              "Parameters": [
+                "BasePlayer"
+              ]
+            },
+            "MSILHash": "tMB72YLcPt6e68I+k2bAXGAd5l+44ZYieMW+530NEek=",
+            "BaseHookName": "OnCowMilked [patch]",
+            "HookCategory": "Animal"
+          }
+        },
+        {
+          "Type": "Simple",
+          "Hook": {
+            "InjectionIndex": 40,
+            "ReturnBehavior": 4,
+            "ArgumentBehavior": 4,
+            "ArgumentString": "this, a0, l4",
+            "HookTypeName": "Simple",
+            "Name": "OnSheepShear",
+            "HookName": "OnSheepShear",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.Sheep",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 0,
+              "Name": "GiveShearItems",
+              "ReturnType": "System.Void",
+              "Parameters": [
+                "BasePlayer",
+                "System.Single"
+              ]
+            },
+            "MSILHash": "tUbM/SO3sxeC4FaSzId2F8B/s6SSCtWsIvd9Fsj9DMc=",
+            "HookCategory": "Animal"
+          }
+        },
+        {
+          "Type": "Modify",
+          "Hook": {
+            "InjectionIndex": 47,
+            "RemoveCount": 0,
+            "Instructions": [
+              {
+                "OpCode": "ldloc_s",
+                "OpType": "VariableIndex",
+                "Operand": "4"
+              },
+              {
+                "OpCode": "ldc_r4",
+                "OpType": "Single",
+                "Operand": "0"
+              },
+              {
+                "OpCode": "callvirt",
+                "OpType": "Method",
+                "Operand": "Assembly-CSharp|Item|Remove(System.Single)"
+              }
+            ],
+            "HookTypeName": "Modify",
+            "Name": "OnSheepShear [patch]",
+            "HookName": "OnSheepShear",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.Sheep",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 0,
+              "Name": "GiveShearItems",
+              "ReturnType": "System.Void",
+              "Parameters": [
+                "BasePlayer",
+                "System.Single"
+              ]
+            },
+            "MSILHash": "tUbM/SO3sxeC4FaSzId2F8B/s6SSCtWsIvd9Fsj9DMc=",
+            "BaseHookName": "OnSheepShear",
+            "HookCategory": "Animal"
+          }
+        },
+        {
+          "Type": "Modify",
+          "Hook": {
+            "InjectionIndex": 51,
+            "RemoveCount": 0,
+            "Instructions": [
+              {
+                "OpCode": "ldloc_s",
+                "OpType": "VariableIndex",
+                "Operand": "4"
+              },
+              {
+                "OpCode": "ldfld",
+                "OpType": "Field",
+                "Operand": "Assembly-CSharp|Item|amount"
+              },
+              {
+                "OpCode": "stloc_s",
+                "OpType": "VariableIndex",
+                "Operand": "5"
+              }
+            ],
+            "HookTypeName": "Modify",
+            "Name": "OnSheepSheared [patch 1]",
+            "HookName": "OnSheepSheared",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.Sheep",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 0,
+              "Name": "GiveShearItems",
+              "ReturnType": "System.Void",
+              "Parameters": [
+                "BasePlayer",
+                "System.Single"
+              ]
+            },
+            "MSILHash": "tUbM/SO3sxeC4FaSzId2F8B/s6SSCtWsIvd9Fsj9DMc=",
+            "BaseHookName": "OnSheepShear [patch]",
+            "HookCategory": "Animal"
+          }
+        },
+        {
+          "Type": "Simple",
+          "Hook": {
+            "InjectionIndex": 59,
+            "ReturnBehavior": 0,
+            "ArgumentBehavior": 4,
+            "ArgumentString": "this, a0, l4, l5",
+            "HookTypeName": "Simple",
+            "Name": "OnSheepSheared",
+            "HookName": "OnSheepSheared",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.Sheep",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 0,
+              "Name": "GiveShearItems",
+              "ReturnType": "System.Void",
+              "Parameters": [
+                "BasePlayer",
+                "System.Single"
+              ]
+            },
+            "MSILHash": "tUbM/SO3sxeC4FaSzId2F8B/s6SSCtWsIvd9Fsj9DMc=",
+            "BaseHookName": "OnSheepSheared [patch 1]",
+            "HookCategory": "Animal"
+          }
+        },
+        {
+          "Type": "Modify",
+          "Hook": {
+            "InjectionIndex": 11,
+            "RemoveCount": 1,
+            "Instructions": [
+              {
+                "OpCode": "brfalse_s",
+                "OpType": "Instruction",
+                "Operand": 67
+              }
+            ],
+            "HookTypeName": "Modify",
+            "Name": "OnSheepSheared [patch 2]",
+            "HookName": "OnSheepSheared",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.Sheep",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 0,
+              "Name": "GiveShearItems",
+              "ReturnType": "System.Void",
+              "Parameters": [
+                "BasePlayer",
+                "System.Single"
+              ]
+            },
+            "MSILHash": "tUbM/SO3sxeC4FaSzId2F8B/s6SSCtWsIvd9Fsj9DMc=",
+            "BaseHookName": "OnSheepSheared",
+            "HookCategory": "Animal"
+          }
+        },
+        {
+          "Type": "Modify",
+          "Hook": {
+            "InjectionIndex": 16,
+            "RemoveCount": 1,
+            "Instructions": [
+              {
+                "OpCode": "brtrue_s",
+                "OpType": "Instruction",
+                "Operand": 67
+              }
+            ],
+            "HookTypeName": "Modify",
+            "Name": "OnSheepSheared [patch 3]",
+            "HookName": "OnSheepSheared",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.Sheep",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 0,
+              "Name": "GiveShearItems",
+              "ReturnType": "System.Void",
+              "Parameters": [
+                "BasePlayer",
+                "System.Single"
+              ]
+            },
+            "MSILHash": "tUbM/SO3sxeC4FaSzId2F8B/s6SSCtWsIvd9Fsj9DMc=",
+            "BaseHookName": "OnSheepSheared [patch 2]",
+            "HookCategory": "Animal"
+          }
+        },
+        {
+          "Type": "Modify",
+          "Hook": {
+            "InjectionIndex": 24,
+            "RemoveCount": 1,
+            "Instructions": [
+              {
+                "OpCode": "ble_s",
+                "OpType": "Instruction",
+                "Operand": 67
+              }
+            ],
+            "HookTypeName": "Modify",
+            "Name": "OnSheepSheared [patch 4]",
+            "HookName": "OnSheepSheared",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.Sheep",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 0,
+              "Name": "GiveShearItems",
+              "ReturnType": "System.Void",
+              "Parameters": [
+                "BasePlayer",
+                "System.Single"
+              ]
+            },
+            "MSILHash": "tUbM/SO3sxeC4FaSzId2F8B/s6SSCtWsIvd9Fsj9DMc=",
+            "BaseHookName": "OnSheepSheared [patch 3]",
             "HookCategory": "Animal"
           }
         }

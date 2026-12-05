@@ -9,7 +9,7 @@ public struct EncryptedValue<T>
 
     public void Set(T newValue) => _value = newValue;
 
-    public override string ToString() => _value?.ToString();
+    public override string ToString() => _value?.ToString() ?? string.Empty;
 
     public static implicit operator T(EncryptedValue<T> encrypted) => encrypted._value;
 

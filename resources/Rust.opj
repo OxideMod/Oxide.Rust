@@ -23565,6 +23565,34 @@
             "BaseHookName": "OnCowMilk [patch 2]",
             "HookCategory": "Animal"
           }
+        },
+        {
+          "Type": "Simple",
+          "Hook": {
+            "InjectionIndex": 30,
+            "ReturnBehavior": 0,
+            "ArgumentBehavior": 4,
+            "ArgumentString": "this, a0, a1",
+            "HookTypeName": "Simple",
+            "Name": "OnLivestockAnimalOwnerChanged",
+            "HookName": "OnLivestockAnimalOwnerChanged",
+            "HookDescription": "",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.LivestockAnimal",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 2,
+              "Name": "SetOwner",
+              "ReturnType": "System.Boolean",
+              "Parameters": [
+                "System.UInt64",
+                "Rust.Ai.Gen2.LivestockAnimal/OwnerChangeReason",
+                "System.String"
+              ]
+            },
+            "MSILHash": "rSW8rJ0ximaLnohfm/NgpuIbKo2wmKhL5eN84e2EmQQ=",
+            "HookCategory": "Animal"
+          }
         }
       ],
       "Modifiers": [

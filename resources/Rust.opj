@@ -23565,6 +23565,63 @@
             "BaseHookName": "OnCowMilk [patch 2]",
             "HookCategory": "Animal"
           }
+        },
+        {
+          "Type": "Modify",
+          "Hook": {
+            "InjectionIndex": 16,
+            "RemoveCount": 0,
+            "Instructions": [
+              {
+                "OpCode": "stloc_1",
+                "OpType": "None"
+              },
+              {
+                "OpCode": "ldloc_1",
+                "OpType": "None"
+              }
+            ],
+            "HookTypeName": "Modify",
+            "Name": "OnLivestockAnimalGrown [patch]",
+            "HookName": "OnLivestockAnimalGrown",
+            "HookDescription": "",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.LivestockAnimal",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 2,
+              "Name": "GrowIntoAdult",
+              "ReturnType": "Rust.Ai.Gen2.LivestockAnimal",
+              "Parameters": []
+            },
+            "MSILHash": "c6JvRtF+LI7EXkPwveiZxewqv/CoehisISVVf5+G4wQ=",
+            "HookCategory": "Animal"
+          }
+        },
+        {
+          "Type": "Simple",
+          "Hook": {
+            "InjectionIndex": 17,
+            "ReturnBehavior": 0,
+            "ArgumentBehavior": 4,
+            "ArgumentString": "this, l1",
+            "HookTypeName": "Simple",
+            "Name": "OnLivestockAnimalGrown",
+            "HookName": "OnLivestockAnimalGrown",
+            "HookDescription": "",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "Rust.Ai.Gen2.LivestockAnimal",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 2,
+              "Name": "GrowIntoAdult",
+              "ReturnType": "Rust.Ai.Gen2.LivestockAnimal",
+              "Parameters": []
+            },
+            "MSILHash": "c6JvRtF+LI7EXkPwveiZxewqv/CoehisISVVf5+G4wQ=",
+            "BaseHookName": "OnLivestockAnimalGrown [patch]",
+            "HookCategory": "Animal"
+          }
         }
       ],
       "Modifiers": [

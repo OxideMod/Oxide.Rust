@@ -23567,6 +23567,59 @@
             "BaseHookName": "OnCowMilk [patch 2]",
             "HookCategory": "Animal"
           }
+        },
+        {
+          "Type": "Simple",
+          "Hook": {
+            "InjectionIndex": 22,
+            "ReturnBehavior": 4,
+            "ArgumentBehavior": 4,
+            "ArgumentString": "this, a0, l2",
+            "HookTypeName": "Simple",
+            "Name": "OnLivestockVendorOfferAccept",
+            "HookName": "OnLivestockVendorOfferAccept",
+            "HookDescription": "",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "LivestockVendor",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 2,
+              "Name": "Server_AcceptOffer",
+              "ReturnType": "System.Boolean",
+              "Parameters": [
+                "BasePlayer"
+              ]
+            },
+            "MSILHash": "+3R4624u31J5jviiS4HmgrUbgmiWI31Azzmiiwqyygk=",
+            "HookCategory": "NPC"
+          }
+        },
+        {
+          "Type": "Simple",
+          "Hook": {
+            "InjectionIndex": 96,
+            "ReturnBehavior": 0,
+            "ArgumentBehavior": 4,
+            "ArgumentString": "this, a0, l2",
+            "HookTypeName": "Simple",
+            "Name": "OnLivestockVendorOfferAccepted",
+            "HookName": "OnLivestockVendorOfferAccepted",
+            "HookDescription": "",
+            "AssemblyName": "Assembly-CSharp.dll",
+            "TypeName": "LivestockVendor",
+            "Flagged": false,
+            "Signature": {
+              "Exposure": 2,
+              "Name": "Server_AcceptOffer",
+              "ReturnType": "System.Boolean",
+              "Parameters": [
+                "BasePlayer"
+              ]
+            },
+            "MSILHash": "+3R4624u31J5jviiS4HmgrUbgmiWI31Azzmiiwqyygk=",
+            "BaseHookName": "OnLivestockVendorOfferAccept",
+            "HookCategory": "NPC"
+          }
         }
       ],
       "Modifiers": [

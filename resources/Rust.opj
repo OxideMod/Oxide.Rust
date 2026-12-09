@@ -9655,7 +9655,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 56,
+            "InjectionIndex": 50,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "l1, a2",
@@ -9675,7 +9675,7 @@
                 "AuthResponse"
               ]
             },
-            "MSILHash": "X5Nxw3hq9gepI/x4QzRmiOoJMGDT6ich6Az54C0WJPs=",
+            "MSILHash": "VQMNyALshQA/kxr9T9DLkVPW0MRZXXm91i/Kquip384=",
             "HookCategory": "Player"
           }
         },
@@ -12361,7 +12361,7 @@
                 "System.Single"
               ]
             },
-            "MSILHash": "xLTbACXv7FTsqkjF1PWa25Cqk3MIuqG8HHYnExuCnqc=",
+            "MSILHash": "hkFh55MBFGlzncx1HOXn6FaVAvuCo/CmKfGXYUMRUQ8=",
             "HookCategory": "Fuel"
           }
         },
@@ -16618,6 +16618,7 @@
             "HookTypeName": "Simple",
             "Name": "OnTattooApplied",
             "HookName": "OnTattooApplied",
+            "HookDescription": "",
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
@@ -16628,10 +16629,11 @@
               "Parameters": [
                 "BasePlayer",
                 "System.Byte[]",
-                "System.Byte[]"
+                "System.Byte[]",
+                "System.Boolean"
               ]
             },
-            "MSILHash": "LX4tGuu1BEd3YieG4HG/QpHpk1kMEuE2e/Y+CRVa0FM=",
+            "MSILHash": "C0+sPNHzFOS0ZTMv22kgDRuprDwTLCvDXmSujPzvTL0=",
             "HookCategory": "Player"
           }
         },
@@ -17661,7 +17663,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 89,
+            "InjectionIndex": 69,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "l2, l3.ToString()",
@@ -17679,7 +17681,7 @@
                 "Epic.OnlineServices.AntiCheatCommon.OnClientActionRequiredCallbackInfo&"
               ]
             },
-            "MSILHash": "s3W/dZqM7zp9RlIe/+PALJrcSgQn7tkmxTl1xkBFh+0=",
+            "MSILHash": "I5dyBzafXMGKAt+HeZZMWYYFIDVK+cxi2mCv8n2UUQI=",
             "HookCategory": "Player"
           }
         },
@@ -17704,7 +17706,7 @@
                 "Epic.OnlineServices.AntiCheatCommon.OnClientActionRequiredCallbackInfo&"
               ]
             },
-            "MSILHash": "s3W/dZqM7zp9RlIe/+PALJrcSgQn7tkmxTl1xkBFh+0=",
+            "MSILHash": "I5dyBzafXMGKAt+HeZZMWYYFIDVK+cxi2mCv8n2UUQI=",
             "BaseHookName": "OnPlayerBanned [EAC]",
             "HookCategory": "Player"
           }

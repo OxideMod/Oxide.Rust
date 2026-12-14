@@ -1,6 +1,6 @@
 {
   "Name": "Rust",
-  "TargetDirectory": "D:\\Servers\\Rust-NewEngine\\bin",
+  "TargetDirectory": "D:\\Servers\\Rust-NewEngineRelease\\bin",
   "Manifests": [
     {
       "AssemblyName": "Assembly-CSharp.dll",
@@ -11673,7 +11673,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "0F7Kyk3StLduDlSHb6mbofUjsMYEH8ctHOq5K61AMuE=",
+            "MSILHash": "2Ltp4Q4bdOOU8aug0bz7wRDf9gb+mdk9opx/WCngKZ0=",
             "HookCategory": "Item"
           }
         },
@@ -14067,7 +14067,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 621,
+            "InjectionIndex": 617,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "l23, this, a0",
@@ -14090,7 +14090,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "0F7Kyk3StLduDlSHb6mbofUjsMYEH8ctHOq5K61AMuE=",
+            "MSILHash": "2Ltp4Q4bdOOU8aug0bz7wRDf9gb+mdk9opx/WCngKZ0=",
             "BaseHookName": "OnItemStacked [1]",
             "HookCategory": "Item"
           }

@@ -180,7 +180,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "CodeLock",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "OnTryToOpen",
@@ -206,7 +205,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "CodeLock",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "OnTryToClose",
@@ -314,7 +312,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PlayerLoot",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "StartLootingEntity",
@@ -414,7 +411,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Deployer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "DoDeploy_Regular",
@@ -441,7 +437,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Deployer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "DoDeploy_Slot",
@@ -548,7 +543,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "OnProjectileAttack",
@@ -573,7 +567,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PlayerMetabolism",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 1,
               "Name": "RunMetabolism",
@@ -608,7 +601,7 @@
                 "Network.Connection"
               ]
             },
-            "MSILHash": "KvZOlcOAKwQ8qq3vs/6AHYyVUqg83jV0k1igKbLmMzw=",
+            "MSILHash": "C2QGphMx/6R52dq/nA7iBXiUx28ZR0KMcIrinRXI7Mk=",
             "HookCategory": "Player"
           }
         },
@@ -690,7 +683,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "H3aOOsoz82P7mq9WpqO3VUNO33SBDalPzHJw/Q2DiTM=",
+            "MSILHash": "LVPJRecpZYfaBJg9uq5rXiErJfb6f67jsYOdW6Y470c=",
             "HookCategory": "Structure"
           }
         },
@@ -782,7 +775,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Signage",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "CanUpdateSign",
@@ -808,7 +800,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Signage",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "LockSign",
@@ -882,7 +873,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "EndSleeping",
@@ -980,7 +970,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "OnReceiveTick",
@@ -1006,7 +995,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "OnAttacked",
@@ -1081,7 +1069,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseMelee",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "CLProject",
@@ -1279,7 +1266,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseLauncher",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "SV_Launch",
@@ -1305,7 +1291,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseProjectile",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "ProcessCLProject",
@@ -1429,7 +1414,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseCombatEntity",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "DoRepair",
@@ -1509,7 +1493,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Landmine",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "RPC_Disarm",
@@ -1634,7 +1617,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ItemModUpgrade",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "ServerCommand",
@@ -1662,7 +1644,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BuildingPrivlidge",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "RemoveSelfAuthorize",
@@ -1810,7 +1791,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Planner",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "DoBuild",
@@ -2157,7 +2137,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 206,
+            "InjectionIndex": 209,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 1,
             "HookTypeName": "Simple",
@@ -2176,7 +2156,7 @@
                 "BaseEntity"
               ]
             },
-            "MSILHash": "QTXiUMJfQGVzRYb/JErNBNSp30YffAyMcNZq5/SyayU=",
+            "MSILHash": "/X/hEBYQMiIy7zs1tLWx3UfXTd8IMAELWZTQDS0hNvo=",
             "HookCategory": "Player"
           }
         },
@@ -2334,7 +2314,7 @@
                 "Network.Message"
               ]
             },
-            "MSILHash": "gI6Io4bkSPaCwP7J2RvTY/qWHJqAJ6WtAvIQPXbVlAQ=",
+            "MSILHash": "Zam+CsDzSIXL19hRYjyXwLl+7HB3nBiBLJ4UuaWF9Oo=",
             "HookCategory": "Player"
           }
         },
@@ -2566,7 +2546,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "StartSleeping",
@@ -2615,7 +2594,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseOven",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 1,
               "Name": "SVSwitch",
@@ -2711,7 +2689,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "FlameTurret",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "CheckTrigger",
@@ -2815,7 +2792,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "QDizhOmr9eVGlTqVCweMd+ONg51h5QdeBa6YXgirjNI=",
+            "MSILHash": "24DFVT7h6VUpsy8p7A0fqddb2PIwOYADxF51mP6do/0=",
             "HookCategory": "Vending"
           }
         },
@@ -2941,7 +2918,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "id1AahFdC6tp/Kn6/jDH4ut8B0MuEMlS4OOO6qiwC0o=",
+            "MSILHash": "YtW+OERqiKhP+VPgDg3+QPLMBFNvQaudOZDy9e1UEE8=",
             "HookCategory": "Vending"
           }
         },
@@ -3110,7 +3087,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PlayerInventory",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "ItemCmd",
@@ -3136,7 +3112,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "SleepingBag",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "AssignToFriend",
@@ -3162,7 +3137,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "CodeLock",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "UnlockWithCode",
@@ -3188,7 +3162,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "CodeLock",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "TryUnlock",
@@ -3214,7 +3187,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "CodeLock",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "TryLock",
@@ -3240,7 +3212,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "CodeLock",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "RPC_ChangeCode",
@@ -3362,7 +3333,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "AutoTurret",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "RemoveSelfAuthorize",
@@ -3388,7 +3358,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "SleepingBag",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "RPC_MakePublic",
@@ -3465,7 +3434,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Item",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "Drop",
@@ -3501,7 +3469,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "90L5UOiY8XE3ctJXDw6JQY12OuTCKSo5hvd9ZGzbvGU=",
+            "MSILHash": "VVU27gYKLgLZp+sdh++WGqITQiYKYKqO089SCbuFRTA=",
             "HookCategory": "Item"
           }
         },
@@ -3667,7 +3635,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseMelee",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "PlayerAttack",
@@ -3849,7 +3816,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "GunTrap",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "CheckTrigger",
@@ -3945,7 +3911,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "Respawn",
@@ -4121,7 +4086,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BradleyAPC",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "VisibilityTest",
@@ -4280,7 +4244,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PatrolHelicopterAI",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "PlayerVisible",
@@ -4306,7 +4269,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseMountable",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "DismountPlayer",
@@ -4387,7 +4349,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseMountable",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "MountPlayer",
@@ -4534,7 +4495,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PlayerBelt",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "DropActive",
@@ -4561,7 +4521,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "AutoTurret",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "ClearList",
@@ -5036,7 +4995,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "HackableLockedCrate",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "RPC_Hack",
@@ -5369,7 +5327,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "FlameThrower",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "FlameTick",
@@ -5490,7 +5447,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseArcadeMachine",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "AddScore",
@@ -5611,7 +5567,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "RelationshipManager",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "TryCreateTeam",
@@ -5662,7 +5617,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "RelationshipManager",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "leaveteam",
@@ -5688,7 +5642,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "RelationshipManager",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "kickmember",
@@ -5966,7 +5919,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "CollectibleEntity",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "DoPickup",
@@ -6327,7 +6279,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "VendingMachine",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "RPC_UpdateShopName",
@@ -6648,7 +6599,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BuildingBlock",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "PayForUpgrade",
@@ -6675,7 +6625,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Planner",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "PayForPlacement",
@@ -7607,7 +7556,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "WireTool",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "CanPlayerUseWires",
@@ -7661,7 +7609,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "SleepingBag",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "SpawnPlayer",
@@ -7975,7 +7922,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseCombatEntity",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "Die",
@@ -8102,7 +8048,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "PlayerInit",
@@ -8442,7 +8387,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseEntity/RPC_Server/IsVisible",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "Test",
@@ -8472,7 +8416,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseEntity/RPC_Server/MaxDistance",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "Test",
@@ -8502,7 +8445,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "GrowableEntity",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "PickFruit",
@@ -9050,7 +8992,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Sail",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "CanRotate",
@@ -9315,7 +9256,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 105,
+            "InjectionIndex": 109,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "l1",
@@ -9332,7 +9273,7 @@
               "ReturnType": "System.Boolean",
               "Parameters": []
             },
-            "MSILHash": "j6L25FsrnLvKj2GLnCkophb6kBjTHWRv94DeVwA2XgM=",
+            "MSILHash": "EELyGnW/IAQ+cok2Q/cC7zeFrzC2Fa3InHrptfwxGxY=",
             "HookCategory": "Naval"
           }
         },
@@ -9427,7 +9368,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PhotoFrame",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "CanUpdateSign",
@@ -9453,7 +9393,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PhotoFrame",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "LockSign",
@@ -9529,7 +9468,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ComputerStation",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "BeginControllingBookmark",
@@ -9686,7 +9624,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "I6Sk18CiWibkk/2pX3JyKHgZvkwSNUVX4g76vRk9/nA=",
+            "MSILHash": "IVz9X/149lrLmvkYF9foBVLK8+jNK0B9vlLI2DtV7Qc=",
             "HookCategory": "Player"
           }
         },
@@ -9709,7 +9647,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "I6Sk18CiWibkk/2pX3JyKHgZvkwSNUVX4g76vRk9/nA=",
+            "MSILHash": "IVz9X/149lrLmvkYF9foBVLK8+jNK0B9vlLI2DtV7Qc=",
             "BaseHookName": "OnDefaultItemsReceive",
             "HookCategory": "Player"
           }
@@ -9922,7 +9860,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ItemModRepair",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "ServerCommand",
@@ -10699,7 +10636,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ComputerStation",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "PlayerServerInput",
@@ -12050,7 +11986,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseNetworkable",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "SendAsSnapshot",
@@ -12077,7 +12012,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "SendEntitySnapshot",
@@ -12151,7 +12085,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "StartServerDemoRecording",
@@ -12394,7 +12327,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "EntityFuelSystem",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "IsInFuelInteractionRange",
@@ -12547,7 +12479,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 28,
+            "InjectionIndex": 42,
             "ReturnBehavior": 4,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, this.activeOtherPhoneController",
@@ -12898,7 +12830,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "VendingMachine",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "DoTransaction",
@@ -13333,7 +13264,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Item",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "MoveToContainer",
@@ -13514,7 +13444,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "SendRespawnOptions",
@@ -13657,7 +13586,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "KaMb8HCi4fs7Bs+EoCvVUAF7Bg/DvljCeAlT1iC/NXs=",
+            "MSILHash": "1QaEcX6wcRNy2VG9htbhLxxh5RrDoWjFBxzErGiFI58=",
             "HookCategory": "Structure"
           }
         },
@@ -13810,7 +13739,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "CCTV_RC",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "Server_SetDir",
@@ -13836,7 +13764,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "RelationshipManager",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "SetRelationship",
@@ -14203,7 +14130,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ElevatorLift",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "CanMove",
@@ -14778,7 +14704,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "AutoTurret",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "AddSelfAuthorize",
@@ -15263,7 +15188,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "CarvablePumpkin",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "CanUpdateSign",
@@ -15337,7 +15261,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "AttackEntity",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 1,
               "Name": "ValidateEyePos",
@@ -15438,7 +15361,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ItemModUnwrap",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "ServerCommand",
@@ -15946,7 +15868,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "EnablePlayerCollider",
@@ -16170,7 +16091,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PatternFirework",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "ServerSetFireworkDesign",
@@ -16227,7 +16147,7 @@
               "ReturnType": "System.Void",
               "Parameters": []
             },
-            "MSILHash": "XcBxbm1rBzLDh3gOA6wyPNk6CwW0rlYi/HpuRwEpgus=",
+            "MSILHash": "fx8Z06bBfo0C4QsKsPtXcKRClXXop7lgV2ZbYzd6QNY=",
             "HookCategory": "Server"
           }
         },
@@ -16406,7 +16326,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 54,
+            "InjectionIndex": 49,
             "ReturnBehavior": 1,
             "ArgumentBehavior": 4,
             "ArgumentString": " l3, l5, a0.player",
@@ -16424,14 +16344,14 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "8R7q6w5FUmuUyJd4e+guXozzb0mZFYfIIip9P+D1ZZA=",
+            "MSILHash": "XNyLura4LDRgzuWST6Fi2Y0Tga1vl9kIzmOHmoyNyK0=",
             "HookCategory": "Crafting"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 112,
+            "InjectionIndex": 118,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": " l3, l5, a0.player",
@@ -16449,7 +16369,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "8R7q6w5FUmuUyJd4e+guXozzb0mZFYfIIip9P+D1ZZA=",
+            "MSILHash": "XNyLura4LDRgzuWST6Fi2Y0Tga1vl9kIzmOHmoyNyK0=",
             "BaseHookName": "OnEntityReskin",
             "HookCategory": "Crafting"
           }
@@ -16684,17 +16604,17 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "0ih9myQ5NnljIOpm2LS7FhSX//wMi2RAZhNVgQfZXaY=",
+            "MSILHash": "6wbk6qZMcujkMydzKq+eOVkEomCdYuw9aOwAIvFTfLk=",
             "HookCategory": "Player"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 64,
+            "InjectionIndex": 84,
             "ReturnBehavior": 0,
-            "ArgumentBehavior": 3,
-            "ArgumentString": "",
+            "ArgumentBehavior": 4,
+            "ArgumentString": "this, a0, a1, a2, a5, a3, a4",
             "HookTypeName": "Simple",
             "Name": "OnTattooApplied",
             "HookName": "OnTattooApplied",
@@ -16710,10 +16630,12 @@
                 "BasePlayer",
                 "System.Byte[]",
                 "System.Byte[]",
+                "System.Byte[]",
+                "System.Byte[]",
                 "System.Boolean"
               ]
             },
-            "MSILHash": "C0+sPNHzFOS0ZTMv22kgDRuprDwTLCvDXmSujPzvTL0=",
+            "MSILHash": "C94zVaDkjn0UPqwbtkZYc1AdNMULeHj/kmaA1ZqEHeg=",
             "HookCategory": "Player"
           }
         },
@@ -16802,7 +16724,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "InstantCameraTool",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "TakePhoto",
@@ -16905,7 +16826,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "TreeEntity",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "DidHitMarker",
@@ -17064,14 +16984,14 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "ewgNVRpMuCCxKlvCH+B8yWwLosV9OBrKvDIB33vrd3w=",
+            "MSILHash": "GhrcfU683iZI8it2BAYDSwKrPclxQu+ZTEf8XfFID5w=",
             "HookCategory": "Seasonal"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 169,
+            "InjectionIndex": 163,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 3,
             "ArgumentString": "",
@@ -17089,7 +17009,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "ewgNVRpMuCCxKlvCH+B8yWwLosV9OBrKvDIB33vrd3w=",
+            "MSILHash": "GhrcfU683iZI8it2BAYDSwKrPclxQu+ZTEf8XfFID5w=",
             "BaseHookName": "OnAdventGiftAward",
             "HookCategory": "Seasonal"
           }
@@ -17121,12 +17041,12 @@
               {
                 "OpCode": "stloc_s",
                 "OpType": "VariableIndex",
-                "Operand": "2"
+                "Operand": "4"
               },
               {
                 "OpCode": "ldloc_s",
                 "OpType": "VariableIndex",
-                "Operand": "2"
+                "Operand": "4"
               },
               {
                 "OpCode": "isinst",
@@ -17141,7 +17061,7 @@
               {
                 "OpCode": "ldloc_s",
                 "OpType": "VariableIndex",
-                "Operand": "2"
+                "Operand": "4"
               },
               {
                 "OpCode": "unbox_any",
@@ -17175,14 +17095,14 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "mUGa0AhUKVfya/vYv5Ja4OhGuLh59n66TnfQ2dOKF/Q=",
+            "MSILHash": "VURY/a6SLHAaoKXbE3FwEXKwIDG79vNAMFNkSyBMonI=",
             "HookCategory": "Seasonal"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 127,
+            "InjectionIndex": 128,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, l0, a0.player, l1",
@@ -17192,7 +17112,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "PaintedItemStorageEntity",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "Server_UpdateImage",
@@ -17201,7 +17120,7 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "NrnqNQzf6gY/fDv2KHJZQp1qr07Lg25jlTOjijUGkig=",
+            "MSILHash": "VgttBpwtSLIFnRm1+rDnT0Kfq2J7iB0OVpqOs7TL8l8=",
             "HookCategory": "Item"
           }
         },
@@ -17856,7 +17775,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePortal",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "UsePortal",
@@ -17931,7 +17849,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ModularCarCodeLock",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "TryOpenWithCode",
@@ -17958,7 +17875,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ModularCarGarage",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "RPC_RequestAddLock",
@@ -18444,7 +18360,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "VehiclePrivilege",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "RemoveSelfAuthorize",
@@ -18495,7 +18410,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "SleepingBag",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "RPC_MakeBed",
@@ -18521,7 +18435,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ConVar.Chat/<sayAs>d__22",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "MoveNext",
@@ -18935,7 +18848,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseNetworkable",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "Load",
@@ -19432,7 +19344,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "MetalDetectorFlag",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "OnFullyDug",
@@ -19458,7 +19369,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "StringLights",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "SERVER_AddPoint",
@@ -20003,7 +19913,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BoomBox",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "Server_UpdateRadioIP",
@@ -20426,14 +20335,14 @@
                 "BaseEntity/RPCMessage"
               ]
             },
-            "MSILHash": "dPi/AaW3BRvuKARd3Oi2jBpIIMg5Av+/gClwv4iJESM=",
+            "MSILHash": "C4C6g6AgZ1aMf3pOeL2AA378UGAX6Dvu+lAhy1mjRTk=",
             "HookCategory": "Structure"
           }
         },
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 207,
+            "InjectionIndex": 240,
             "ReturnBehavior": 0,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, a1, a0.gradeBase.type, a0.gradeBase.skin",
@@ -20454,7 +20363,7 @@
                 "System.Boolean"
               ]
             },
-            "MSILHash": "H3aOOsoz82P7mq9WpqO3VUNO33SBDalPzHJw/Q2DiTM=",
+            "MSILHash": "LVPJRecpZYfaBJg9uq5rXiErJfb6f67jsYOdW6Y470c=",
             "BaseHookName": "OnStructureUpgrade",
             "HookCategory": "Structure"
           }
@@ -20526,7 +20435,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BradleyAPC",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "OnScientistMounted",
@@ -20577,7 +20485,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ModularCarGarage",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "RPC_RequestNewCode",
@@ -20629,7 +20536,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ModularCarCodeLock",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "HasLockPermission",
@@ -20783,7 +20689,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "NPCPlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "CreateCorpse",
@@ -21022,7 +20927,7 @@
         {
           "Type": "Simple",
           "Hook": {
-            "InjectionIndex": 68,
+            "InjectionIndex": 82,
             "ReturnBehavior": 1,
             "ArgumentBehavior": 4,
             "ArgumentString": "this, a0",
@@ -21040,7 +20945,7 @@
                 "BasePlayer"
               ]
             },
-            "MSILHash": "+SAj44BHw0xDGvWN53tdyBMlDv8Vctnt9kTp7PPOV0Y=",
+            "MSILHash": "fvy1WFK2gWkKQMvBI4uuSrJYgl/Nl42fzRaGmYNTsM0=",
             "HookCategory": "NPC"
           }
         },
@@ -21592,7 +21497,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer/<OnFeedbackReport>d__829",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "MoveNext",
@@ -21641,7 +21545,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer/<OnPlayerReported>d__828",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "MoveNext",
@@ -21690,7 +21593,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "SteamInventory/<UpdateSteamInventory>d__12",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "MoveNext",
@@ -21949,7 +21851,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BasePlayer",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "OnMedicalToolApplied",
@@ -22085,7 +21986,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "BaseNetworkable",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "SendAsSnapshot",
@@ -22325,7 +22225,7 @@
               "ReturnType": "System.Boolean",
               "Parameters": []
             },
-            "MSILHash": "j6L25FsrnLvKj2GLnCkophb6kBjTHWRv94DeVwA2XgM=",
+            "MSILHash": "EELyGnW/IAQ+cok2Q/cC7zeFrzC2Fa3InHrptfwxGxY=",
             "BaseHookName": "OnDeepSeaOpened",
             "HookCategory": "Naval"
           }
@@ -22397,7 +22297,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Rust.Ai.Gen2.State_Dead",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "StartRagdoll",
@@ -22735,7 +22634,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "RentableShop",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "OnShopOpened",
@@ -22761,7 +22659,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "RentableShop",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "CompleteBreakIn",
@@ -22787,7 +22684,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ApartmentDoor",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 0,
               "Name": "CompleteBreakIn",
@@ -22813,7 +22709,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "ApartmentBuilding",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "TryUpgradeRoom",
@@ -23500,7 +23395,6 @@
             "AssemblyName": "Assembly-CSharp.dll",
             "TypeName": "Rust.Ai.Gen2.LivestockAnimal",
             "Flagged": false,
-            "FlagReason": "Referenced method has changed.",
             "Signature": {
               "Exposure": 2,
               "Name": "RefusesToTarget",

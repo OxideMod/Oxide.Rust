@@ -1,5 +1,6 @@
 using System;
 using System.Globalization;
+using System.Text;
 using Oxide.Core;
 using Oxide.Core.Libraries.Covalence;
 
@@ -193,6 +194,33 @@ namespace Oxide.Game.Rust.Libraries.Covalence
 
         #region Chat and Commands
 
+        [ThreadStatic]
+        private static StringBuilder replies;
+
+        internal void RunCommand(ConsoleSystem.Arg arg, Action callback)
+        {
+            if (arg.Option.PrintOutput)
+            {
+                callback();
+                return;
+            }
+
+            StringBuilder previousReplies = replies;
+            replies = new StringBuilder();
+            try
+            {
+                callback();
+            }
+            finally
+            {
+                if (replies.Length > 0)
+                {
+                    arg.ReplyWith(replies.ToString());
+                }
+                replies = previousReplies;
+            }
+        }
+
         /// <summary>
         /// Sends the specified message and prefix to the player
         /// </summary>
@@ -203,7 +231,18 @@ namespace Oxide.Game.Rust.Libraries.Covalence
         {
             message = args.Length > 0 ? string.Format(Formatter.ToPlaintext(message), args) : Formatter.ToPlaintext(message);
             string formatted = prefix != null ? $"{prefix} {message}" : message;
-            Interface.Oxide.LogInfo(formatted);
+            if (replies == null)
+            {
+                Interface.Oxide.LogInfo(formatted);
+            }
+            else
+            {
+                if (replies.Length > 0)
+                {
+                    replies.Append('\n');
+                }
+                replies.Append(formatted);
+            }
         }
 
         /// <summary>

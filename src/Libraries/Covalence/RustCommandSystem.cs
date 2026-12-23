@@ -224,7 +224,7 @@ namespace Oxide.Game.Rust.Libraries.Covalence
                     else if (arg.Connection == null)
                     {
                         consolePlayer.LastCommand = CommandType.Console;
-                        callback(consolePlayer, command, ExtractArgs(arg));
+                        consolePlayer.RunCommand(arg, () => callback(consolePlayer, command, ExtractArgs(arg)));
                     }
                 }
             };

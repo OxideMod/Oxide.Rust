@@ -1,9 +1,12 @@
+extern alias References;
+using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
 using Oxide.Core;
 using Oxide.Core.Libraries.Covalence;
 using Oxide.Core.Plugins;
+using References::Newtonsoft.Json;
 
 namespace Oxide.Game.Rust
 {
@@ -295,7 +298,7 @@ namespace Oxide.Game.Rust
         /// <param name="command"></param>
         /// <param name="args"></param>
         [HookMethod("PluginsCommand")]
-        private void PluginsCommand(IPlayer player)
+        private void PluginsCommand(IPlayer player, string command, string[] args)
         {
             Plugin[] loadedPlugins = pluginManager.GetPlugins().Where(pl => !pl.IsCorePlugin).ToArray();
             HashSet<string> loadedPluginNames = new HashSet<string>(loadedPlugins.Select(pl => pl.Name));
@@ -306,6 +309,27 @@ namespace Oxide.Game.Rust
                 {
                     unloadedPluginErrors[name] = loader.PluginErrors.TryGetValue(name, out string msg) ? msg : "Unloaded"; // TODO: Localization
                 }
+            }
+
+            if (args.Length > 0 && args[0].Equals("-json"))
+            {
+                string json = JsonConvert.SerializeObject(new
+                {
+                    Plugins = loadedPlugins.Where(p => p.Filename != null).Select(p => new
+                    {
+                        p.Name,
+                        p.Title,
+                        p.Version,
+                        p.Author,
+                        TotalHookTime = TimeSpan.FromSeconds(p.TotalHookTime),
+                        TotalMemoryUsed = p.TotalHookMemory,
+                        FileName = p.Filename.Basename()
+                    }),
+                    Unloaded = unloadedPluginErrors.Where(p => p.Value == "Unloaded").Select(p => p.Key),
+                    Failed = unloadedPluginErrors.Where(p => p.Value != "Unloaded").Select(p => new { Name = p.Key, Error = p.Value })
+                });
+                player.Reply("{0}", null, json);
+                return;
             }
 
             int totalPluginCount = loadedPlugins.Length + unloadedPluginErrors.Count;

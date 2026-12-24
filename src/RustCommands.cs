@@ -498,7 +498,8 @@ namespace Oxide.Game.Rust
             }
 
             string mode = args[0];
-            string name = args.Length == 2 ? args[1].Sanitize() : string.Empty;
+            bool permsOnly = args.Length == 3 && mode.Equals("group") && args[2].Equals("perms");
+            string name = args.Length == 2 || permsOnly ? args[1].Sanitize() : string.Empty;
 
             if (mode.Equals("perms"))
             {
@@ -576,11 +577,17 @@ namespace Oxide.Game.Rust
                     return;
                 }
 
-                string[] users = permission.GetUsersInGroup(name);
                 string[] perms = permission.GetGroupPermissions(name);
-                string result = $"{string.Format(lang.GetMessage("GroupPlayers", this, player.Id), name)}:\n";
-                result += users.Length > 0 ? string.Join(", ", users) : lang.GetMessage("NoPlayersInGroup", this, player.Id);
-                result += $"\n\n{string.Format(lang.GetMessage("GroupPermissions", this, player.Id), name)}:\n";
+                string result = string.Empty;
+                if (!permsOnly)
+                {
+                    string[] users = permission.GetUsersInGroup(name);
+                    result = $"{string.Format(lang.GetMessage("GroupPlayers", this, player.Id), name)}:\n";
+                    result += users.Length > 0 ? string.Join(", ", users) : lang.GetMessage("NoPlayersInGroup", this, player.Id);
+                    result += "\n\n";
+                }
+
+                result += $"{string.Format(lang.GetMessage("GroupPermissions", this, player.Id), name)}:\n";
                 result += perms.Length > 0 ? string.Join(", ", perms) : lang.GetMessage("NoGroupPermissions", this, player.Id);
                 string parent = permission.GetGroupParent(name);
                 while (permission.GroupExists(parent))
